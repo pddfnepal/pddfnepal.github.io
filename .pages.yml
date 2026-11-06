@@ -18,6 +18,9 @@ content:
       - name: title_ne
         label: शीर्षक (नेपाली)
         type: string
+      - name: date_ad
+        label: Date — pick it from the calendar (the site shows it in both BS and AD automatically)
+        type: date
       - name: date
         label: Date (English), e.g. 3 December 2025
         type: string
