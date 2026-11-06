@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Financial Administration Policy</title>
+<meta name="description" content="Financial Administration Policy 2072, Second Amendment 2082 of Panchkoshi Disability Development Forum, Dailekh.">
+<link rel="icon" href="../images/logo-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&display=swap">
+<style>
+/* Layout: a policy document page in the website's colours. Header band, contents list, then numbered chapters with readable tables. */
+:root {
+  --bg: #f3f9fd; --surface: #ffffff; --ink: #0b2236; --muted: #415468; --line: #cfe3f1;
+  --blue: #005a9e; --logo-blue: #0072b2; --sky: #eaf5fc; --red: #c8102e; --navy: #063a63;
+  --band: linear-gradient(90deg, #063a63 0%, #0072b2 100%);
+  --font-display: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.75; }
+a { color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid #ffc21a; outline-offset: 2px; border-radius: 4px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 50rem; margin: 0 auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--red); color: #fff; padding: 0.6rem 1rem; border-radius: 8px; font-weight: 700; z-index: 5; }
+.skip:focus { top: 0.6rem; }
+
+.top { background: var(--band); color: #fff; border-bottom: 5px solid var(--red); }
+.top-row { display: flex; align-items: center; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+.top-row img { width: 3.6rem; height: 3.6rem; border-radius: 50%; background: #fff; flex: none; }
+.top-row .org { display: grid; line-height: 1.3; margin-right: auto; min-width: 0; }
+.top-row .org strong { font-family: var(--font-display); font-size: 1.05rem; }
+.top-row .org span { font-size: 0.9rem; color: #d6e6ff; }
+.top-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.pill { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.pill.light { background: #fff; color: #063a63; }
+.pill.ghost { color: #fff; border: 2px solid rgba(255,255,255,0.7); }
+.pill svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.title { padding-block: 1.6rem 2.2rem; }
+.title p { margin: 0; color: #ffd6dc; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.title h1 { font-family: var(--font-display); font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.2; margin: 0.4rem 0 0.6rem; text-wrap: balance; }
+.title .meta { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.title .meta span { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 0.1rem 0.8rem; font-size: 0.92rem; }
+
+main { padding-block: 2rem 4rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.toc { margin-bottom: 2rem; }
+.toc h2 { font-family: var(--font-display); font-size: 1.2rem; margin: 0 0 0.6rem; }
+.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2rem; }
+.toc li { break-inside: avoid; padding: 0.15rem 0; }
+@media (max-width: 40rem) { .toc ol { columns: 1; } .card { padding: 1.2rem 1.1rem; } }
+
+section.chapter { margin-top: 2.6rem; }
+section.chapter > h2 { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.3; margin: 0 0 1rem; padding-bottom: 0.6rem; border-bottom: 3px solid var(--line); display: flex; gap: 0.7rem; align-items: baseline; }
+section.chapter > h2 .num { flex: none; background: var(--logo-blue); color: #fff; border-radius: 10px; font-size: 0.95rem; padding: 0.15rem 0.6rem; }
+h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 1.8rem 0 0.5rem; color: var(--blue); }
+h4 { font-family: var(--font-display); font-size: 1.02rem; margin: 1.3rem 0 0.4rem; }
+p { margin: 0.5rem 0; }
+ul.items { list-style: none; margin: 0.4rem 0; padding: 0; display: grid; gap: 0.45rem; }
+ul.items > li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); }
+ul.items > li > b { color: var(--blue); }
+ol.heads { margin: 0.4rem 0; padding-left: 1.8rem; display: grid; gap: 0.35rem; }
+.table-wrap { overflow-x: auto; margin: 0.8rem 0 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 22rem; }
+th, td { text-align: left; padding: 0.7rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { background: var(--sky); font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+tbody tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note { margin-top: 2.6rem; background: var(--sky); border-left: 5px solid var(--logo-blue); border-radius: 12px; padding: 1rem 1.2rem; color: var(--muted); }
+.back { margin-top: 2.4rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.to-top { font-weight: 700; }
+@media print {
+  .top-actions, .back, .skip { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; font-family: "Atkinson Hyperlegible", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  h1, h2, h3, h4, .top-row .org strong { font-family: "Lexend", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  .top { background: #063a63 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card, .table-wrap { border-color: #bbb; }
+  section.chapter { break-before: auto; }
+  h2, h3, h4 { break-after: avoid; }
+  tr, ul.items > li { break-inside: avoid; }
+  .toc ol { columns: 2; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#policy">Skip to the policy text</a>
+
+<header class="top gutter">
+  <div class="wrap top-row">
+    <img src="../images/logo-small.jpg" alt="" width="96" height="96">
+    <span class="org"><strong>Panchakoshi Disability Development Forum</strong><span>Dailekh, Karnali Province, Nepal</span></span>
+    <nav class="top-actions" aria-label="Page actions">
+      <a class="pill ghost" href="../index.html#policies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>All policies</a>
+      <a class="pill light" href="../uploads/policies/financial-administration-policy-2072-second-amendment-2082.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download PDF</a>
+    </nav>
+  </div>
+  <div class="wrap title">
+    <p>Policy document</p>
+    <h1>Financial Administration Policy 2072, Second Amendment 2082</h1>
+    <div class="meta"><span>Panchkoshi Disability Development Forum, Dailekh</span><span>8 chapters</span><span>English translation</span></div>
+  </div>
+</header>
+
+<main id="policy" class="gutter">
+  <div class="wrap">
+    <nav class="card toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">Contents</h2>
+      <ol>
+        <li><a href="#preamble">Preamble</a></li>
+        <li><a href="#ch1">Introduction</a></li>
+        <li><a href="#ch2">Financial System</a></li>
+        <li><a href="#ch3">Accounting System</a></li>
+        <li><a href="#ch4">Advances and Settlement</a></li>
+        <li><a href="#ch5">Procurement Management</a></li>
+        <li><a href="#ch6">Records, Custody and Protection of Assets</a></li>
+        <li><a href="#ch7">Audit</a></li>
+        <li><a href="#ch8">Interpretation and Amendment</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="preamble" aria-labelledby="preamble-title">
+      <h2 id="preamble-title" style="font-family:var(--font-display);font-size:1.3rem;margin:0 0 0.4rem">Preamble</h2>
+      <p>To make the financial management of Panchkoshi Disability Development Forum, Dailekh systematic and disciplined, and to establish financial good governance, this Second Amendment 2082 of the Financial Administration Policy 2072 has been issued. It is issued with due regard to prevailing laws, under the authority granted by Section 30, Sub-section 1 of Chapter 6 of the Statute of Panchkoshi Disability Development Forum, Dailekh 2062 (First Amendment 2076).</p>
+    </section>
+
+    <section class="chapter" id="ch1" aria-labelledby="ch1-title">
+      <h2 id="ch1-title"><span class="num">Chapter 1</span>Introduction</h2>
+      <h3>1.1 Short title and commencement</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>This policy shall be called the Financial Administration Policy 2072, Second Amendment 2082 of Panchkoshi Disability Development Forum, Dailekh.</span></li>
+        <li><b>(b)</b><span>This policy comes into effect after the Executive Committee decides on it. It must be ratified by the first General Assembly held after the date the Executive Committee issues it.</span></li>
+      </ul>
+      <h3>1.2 Objectives of the financial administration policy</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>To establish financial regularity.</span></li>
+        <li><b>(b)</b><span>To run day-to-day financial operations.</span></li>
+        <li><b>(c)</b><span>To ensure income and expenditure are justified.</span></li>
+        <li><b>(d)</b><span>To ensure accuracy and transparency in accounts.</span></li>
+        <li><b>(e)</b><span>To ensure the effectiveness of services delivered.</span></li>
+        <li><b>(f)</b><span>To implement a clean financial system.</span></li>
+      </ul>
+      <h3>1.3 Definitions</h3>
+      <p>Unless the subject or context requires otherwise:</p>
+      <ul class="items">
+        <li><b>(a)</b><span>"Policy" means this Financial Administration Policy 2072, Second Amendment 2082.</span></li>
+        <li><b>(b)</b><span>"Organisation" means Panchkoshi Disability Development Forum, Dailekh.</span></li>
+        <li><b>(c)</b><span>"General Assembly" means the assembly under Section 12 of the organisation's Statute.</span></li>
+        <li><b>(d)</b><span>"Committee" means the committee formed under Section 14 of the Statute.</span></li>
+        <li><b>(e)</b><span>"Fiscal year" means the period from 1 Shrawan to the end of Ashadh (mid-July to mid-July).</span></li>
+        <li><b>(f)</b><span>"Staff" means the organisation's permanent, temporary or contract employees and experts.</span></li>
+        <li><b>(g)</b><span>"Office bearer" means the organisation's Chairperson, Vice-Chairperson, Secretary, Treasurer and Members.</span></li>
+        <li><b>(h)</b><span>"Chairperson" means the Chairperson of the organisation.</span></li>
+        <li><b>(i)</b><span>"Fund" means the money or cash (financial resources) and property (capital) needed to run the organisation.</span></li>
+        <li><b>(j)</b><span>"Statute" means the Statute of Panchkoshi Disability Development Forum, Dailekh.</span></li>
+        <li><b>(k)</b><span>"Prescribed" means as prescribed in the Statute and this policy, and where not prescribed, as decided by the Executive Committee.</span></li>
+        <li><b>(l)</b><span>"Secretariat" means the secretariat formed under the Statute.</span></li>
+      </ul>
+      <h3>1.4 Authority to interpret the policy</h3>
+      <p>The final authority to interpret this policy rests with the Executive Committee.</p>
+    </section>
+
+    <section class="chapter" id="ch2" aria-labelledby="ch2-title">
+      <h2 id="ch2-title"><span class="num">Chapter 2</span>Financial System</h2>
+      <h3>2.1 Sources of income</h3>
+      <p>The organisation's sources of income are as follows.</p>
+      <h4>2.1.1 Internal sources</h4>
+      <ul class="items">
+        <li><b>(a)</b><span>Membership fees and renewal fees.</span></li>
+        <li><b>(b)</b><span>Contributions from members and staff by way of encouragement.</span></li>
+        <li><b>(c)</b><span>Amounts received for use of the organisation's internal tools and equipment.</span></li>
+        <li><b>(d)</b><span>Amounts collected from various programs (dramas, cultural programs, sports, documentary screenings, etc.).</span></li>
+        <li><b>(e)</b><span>Amounts received for consultancy services provided by the organisation.</span></li>
+        <li><b>(f)</b><span>Donations (in kind and cash) and prize money from various bodies and individuals.</span></li>
+        <li><b>(g)</b><span>Funds received from banks and financial institutions for social work.</span></li>
+        <li><b>(h)</b><span>Funds received in partnership with various bodies for social development.</span></li>
+      </ul>
+      <h4>2.1.2 External sources</h4>
+      <ul class="items">
+        <li><b>(a)</b><span>Grants from financial institutions, companies and trusts.</span></li>
+        <li><b>(b)</b><span>Grants from national and international donor agencies.</span></li>
+        <li><b>(c)</b><span>Grants and support received through various media for social work in line with the organisation's goals and objectives.</span></li>
+      </ul>
+      <h3>2.2 Fund management</h3>
+      <ul class="items">
+        <li><b>(a)</b><span><strong>Internal fund.</strong> Membership and renewal fees, contributions from members and staff, income from use of tools and equipment, program collections, service income, donations and prizes, and interest from banks and financial institutions will be held in a separate internal fund account in the organisation's name. This fund is kept safe as the organisation's seed money. It may be spent in the organisation's interest by decision of the Executive Committee, and that decision must be passed by the General Assembly.</span></li>
+        <li><b>(b)</b><span><strong>Organisation development fund.</strong> This consists of overhead and management-cost amounts received from national and international donors, companies and trusts. A staff accrued-leave fund will also be established and managed.</span></li>
+        <li><b>(c)</b><span><strong>Project and program operation fund.</strong> Grants from financial institutions, companies, trusts, national and international donors and media will be deposited as separate funds for each project and program, and implemented according to the agreement with the party concerned.</span></li>
+      </ul>
+      <h3>2.3 Petty cash fund</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>To pay small day-to-day expenses of projects and programs, a petty cash fund of up to Rs 5,000 (five thousand) will be set up from the project/program fund. It is held by a person designated by the organisation, with approval of the Executive Director or office chief.</span></li>
+        <li><b>(b)</b><span>Only expenses of up to Rs 5,000 at a time may be paid from petty cash. Anything larger must be paid by cheque.</span></li>
+        <li><b>(c)</b><span>Petty cash must be recorded in a petty cash book.</span></li>
+        <li><b>(d)</b><span>When the petty cash balance falls to Rs 2,000 (two thousand), the fund must be replenished.</span></li>
+        <li><b>(e)</b><span>The petty cash account must be checked every month and replenished with approval of the Executive Director or office chief.</span></li>
+        <li><b>(f)</b><span>The Chairperson, Treasurer, Executive Director and Project Chief may carry out surprise checks of petty cash at any time.</span></li>
+      </ul>
+      <h3>2.4 Operation of funds</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>For all funds under Section 2.2, separate accounts will be opened in banks recognised by Nepal Rastra Bank. Accounts are operated by the joint signatures of the Chairperson, Vice-Chairperson, Treasurer and Executive Director; any payment requires the mandatory signatures of any two of them. For projects, accounts may be operated as needed by joint signature of the project chief and staff designated by the Executive Committee. If a signatory is absent for a long period, the Executive Committee may designate another member.</span></li>
+        <li><b>(b)</b><span>Cheques for all bank accounts in the organisation's name are held by the Finance and Administration Chief. Cheques for accounts in a program's name are held by the accounts officer of that project or program.</span></li>
+        <li><b>(c)</b><span><strong>Provident fund account.</strong> Provident fund amounts deducted from staff salaries are deposited through the relevant institution or bank. The account is operated separately in each staff member's name, under the Chairperson's guardianship and the Committee's control. 10% of each staff member's basic salary, plus an additional 10% from the organisation or project, is contributed to the provident fund.</span></li>
+        <li><b>(d)</b><span><strong>Gratuity fund account.</strong> The organisation pays 8.33% of basic salary monthly to staff as gratuity. This amount is deducted each month when salaries are paid and deposited in a bank recognised by Nepal Rastra Bank to establish the fund.</span></li>
+      </ul>
+      <h3>2.5 Budget formulation, allocation, approval, release, transfer and expenditure</h3>
+      <h4>(a) Budget formulation</h4>
+      <ol class="heads">
+        <li>To run programs systematically in line with the organisation's goals, the Executive Committee prepares the annual plan, program and budget and submits them to the General Assembly for approval.</li>
+        <li>Projects and programs funded by national and international donors, companies and trusts are implemented according to the agreement between the party concerned and the organisation.</li>
+      </ol>
+      <h4>(b) Allocation by budget expenditure heading</h4>
+      <p>Expenses are allocated under the following main budget headings:</p>
+      <ol class="heads">
+        <li><strong>Salary:</strong> basic salary, provident fund / citizen investment fund, gratuity, grade, Dashain (festival) expenses, communication expenses, accrued leave.</li>
+        <li><strong>Allowances:</strong> risk allowance, overtime, remote-area allowance, dearness allowance, and additional allowances paid by Committee decision, including to staff of other offices.</li>
+        <li><strong>Daily travel allowance:</strong> domestic and foreign travel.</li>
+        <li><strong>Utilities:</strong> office kitchen, water, electricity charges, etc.</li>
+        <li><strong>Communication:</strong> telephone, fax, email and internet, website, and other communication costs.</li>
+        <li><strong>Consumable services:</strong> photocopying, postage, delivery, signboard writing, transport, and essential support decided by the Committee.</li>
+        <li><strong>Office goods:</strong> electrical equipment, vehicles, stationery, furniture and furnishings.</li>
+        <li><strong>Repair and maintenance:</strong> electrical equipment, vehicles, furniture and buildings.</li>
+        <li><strong>Printing:</strong> printing of various titles by printing presses.</li>
+        <li><strong>Newspapers and publications:</strong> national and local newspapers, program-related books.</li>
+        <li><strong>Vehicle fuel:</strong> motorcycles and other vehicles designated by the Committee.</li>
+        <li><strong>Fuel for other purposes:</strong> kerosene, petrol, diesel, candles, batteries for wall clocks and microphones, etc.</li>
+        <li><strong>General Assembly, monitoring, meetings and seminars:</strong> General Assembly and conventions, Executive Committee meetings, review meetings, seminars and monitoring costs.</li>
+        <li><strong>Incentive allowances and awards:</strong> incentives, awards or gifts for the Committee and staff.</li>
+        <li><strong>Refreshments and hospitality:</strong> hosting office bearers and guests.</li>
+        <li><strong>Consultancy services:</strong> special consultancy services for the organisation's development.</li>
+        <li><strong>Audit:</strong> annual and internal audit costs.</li>
+        <li><strong>Financial assistance:</strong> support for citizens affected by natural and human-made disasters.</li>
+        <li><strong>Sports, archaeology, art and culture:</strong> costs of related programs.</li>
+        <li><strong>Programs/projects:</strong> costs of projects prepared by the organisation.</li>
+        <li><strong>Insurance:</strong> accident and health insurance for office bearers, members and staff.</li>
+        <li><strong>Miscellaneous:</strong> incidental expenses.</li>
+      </ol>
+      <p>Besides these headings, the Executive Committee may allocate budget to other headings as needed, but such spending must be decided and approved by the Committee. For projects and programs, the budget headings in the agreement with the donor, partner, company or trust apply.</p>
+      <h4>(c) Budget approval</h4>
+      <ol class="heads">
+        <li>The Executive Committee submits the annual budget and program to the General Assembly; it is implemented after the Assembly approves it.</li>
+        <li>The annual budget and program under an agreement with a partner or donor is submitted by the Executive Director to the Executive Committee, and implemented after the Committee approves it.</li>
+        <li>The General Assembly and Executive Committee may approve a budget and program as submitted, or with changes.</li>
+        <li>The budget and program approved by the Executive Committee is presented by the Treasurer to the General Assembly, which passes it.</li>
+        <li>Details of the estimated budget and program approved by the General Assembly must be sent to partner organisations for their information.</li>
+      </ol>
+      <h4>(d) Budget release</h4>
+      <ol class="heads">
+        <li>The Executive Director / Project Chief has the authority to request release of the budget approved under 2.5(c)(2) from the partner or donor.</li>
+        <li>The Executive Director / Project Chief has the authority to release the program budget received under 2.5(d)(1). After spending amounts released monthly, bi-monthly, quarterly, four-monthly or half-yearly, the program/project chief must submit a financial progress report to the Finance and Administration Chief. The Executive Director must present that report to the Executive Committee meeting for decision.</li>
+        <li>For essential support or compensation not covered by the approved program and budget headings — such as medical expenses, or support to a person or organisation for visits and institutional work — the secretariat member, Executive Director or office chief must, for each request, submit details with justification and reasons to the Executive Committee for additional budget approval. If approved, the amount may be paid according to the decision.</li>
+      </ol>
+      <h4>(e) Transfer between headings (virement)</h4>
+      <ol class="heads">
+        <li>Within a year, up to 10% may be transferred from one approved heading to another without affecting the total program budget. The Executive Director or Project Chief may do this with the Chairperson's approval, after consulting the Finance and Administration Chief.</li>
+        <li>Transfers above 10% require Executive Committee approval for the organisation development fund. For program and project funds, the Executive Committee must request approval from the donor concerned.</li>
+      </ol>
+      <h4>(f) Budget expenditure</h4>
+      <ol class="heads">
+        <li>Authority to spend the amounts allocated under each heading for programs, projects and office operation rests with the relevant program/project chief, with approval from the Chairperson.</li>
+        <li>Before an expense is recorded, the accounts officer must check it thoroughly to confirm it follows procedure. All receipts and bills must be verified by the project's program coordinator, recommended by the Finance and Administration Chief, and certified by the Executive Director.</li>
+        <li>Payment vouchers based on certified receipts and bills are prepared by the project/program accounts officer, verified by the Finance and Administration Chief, and certified by the Chairperson.</li>
+        <li>The authorised officer must make sure all expenditure procedures are followed. Suppliers are paid only after goods are received or services delivered, and after the person responsible for inventory has recorded the goods in stock.</li>
+        <li>Before payment, the accounts officer must check all discounts, tax deductions and bills.</li>
+      </ol>
+    </section>
+
+    <section class="chapter" id="ch3" aria-labelledby="ch3-title">
+      <h2 id="ch3-title"><span class="num">Chapter 3</span>Accounting System</h2>
+      <h3>3.1 Accounts and bookkeeping</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>To keep income and expenditure accounts accurate, records must follow the double-entry system.</span></li>
+        <li><b>(b)</b><span>Accounts are kept on a cash and accrual basis.</span></li>
+        <li><b>(c)</b><span>Income and expenditure must be classified by heading and recorded under the relevant heading.</span></li>
+        <li><b>(d)</b><span>Every expense under any heading needs a journal voucher, with supporting bills, invoices and other required documents attached.</span></li>
+        <li><b>(e)</b><span>Expenses above Rs 5,000 (five thousand) must be paid by cheque.</span></li>
+        <li><b>(f)</b><span>Every income and expenditure transaction must be posted separately under its heading.</span></li>
+        <li><b>(g)</b><span>For any cash received or paid from petty cash, a cash receiving/payment bill must be made, and its counterfoil kept with the relevant voucher.</span></li>
+        <li><b>(h)</b><span>Payments above Rs 20,000 (twenty thousand) to firms or suppliers for goods or services must be made by account-payee (A/C payee) cheque.</span></li>
+      </ul>
+      <h3>3.2 Duties and responsibilities for keeping and controlling accounts</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>The Finance and Administration Chief is fully responsible for keeping program accounts in order and controlling them. The Executive Director or office chief monitors this and presents it to the Executive Committee for action.</span></li>
+        <li><b>(b)</b><span>The accounts officer is responsible for assisting the program coordinator, Finance and Administration Chief and Executive Director in presenting financial transactions to the Committee, checking accounts, arranging audits and preparing financial reports.</span></li>
+      </ul>
+      <h3>3.3 Proof and verification of financial transactions</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>Daily income and expenditure statements, receipt vouchers, and expense receipts and bills must be certified by the authorised officer or a person they have delegated.</span></li>
+        <li><b>(b)</b><span>The accounts officer must keep transactions clear, properly recorded and up to date. Every income, expenditure and other transaction must be backed by bills, invoices and documents, kept safe and in order.</span></li>
+        <li><b>(c)</b><span>The Finance and Administration Chief and Executive Director are responsible for protecting the organisation's cash and goods from loss, damage and negligence.</span></li>
+      </ul>
+      <h3>3.4 Financial reports</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>Project/program financial reports are prepared as per the accounting agreement and submitted to the Finance and Administration Chief one day before the date set by the project/program. The Finance and Administration Chief submits them to the Executive Director within one day. The Executive Director submits them to partner organisations as the agreement requires, and also to the Executive Committee.</span></li>
+        <li><b>(b)</b><span>For the organisation development fund and internal fund, the Finance and Administration Chief prepares a report and submits it to the Executive Director within 2 (two) days of the month's end. The Executive Director presents overall financial progress reports to the Executive Committee meeting monthly, quarterly, half-yearly and annually.</span></li>
+        <li><b>(c)</b><span>The financial statements are:
+          <ol class="heads">
+            <li>Cash flow statement</li>
+            <li>Fund flow statement</li>
+            <li>Trial balance</li>
+            <li>Income and expenditure statement</li>
+            <li>Balance sheet</li>
+            <li>Budget versus expenditure statement</li>
+            <li>Bank reconciliation statement</li>
+            <li>Fixed asset statement</li>
+          </ol></span></li>
+      </ul>
+    </section>
+
+    <section class="chapter" id="ch4" aria-labelledby="ch4-title">
+      <h2 id="ch4-title"><span class="num">Chapter 4</span>Advances and Settlement</h2>
+      <h3>4.1 Authority to give advances</h3>
+      <p>When office bearers or staff need to be sent on the organisation's work within or outside the district, an advance may be provided.</p>
+      <ul class="items">
+        <li><b>(a)</b><span>Advances to members, office bearers and staff from the project/program or office budget are recommended by the project/program chief, checked by the Finance and Administration Chief, and approved by the Chairperson / Executive Director. When the project/program chief, Executive Director, members or office bearers take an advance, it is approved by the Chairperson on the Finance and Administration Chief's recommendation. An advance for the Finance and Administration Chief is approved by the Chairperson on the Executive Director's recommendation.</span></li>
+        <li><b>(b)</b><span>Advances against salary and allowances are given to project/program and internal staff only when found to be essential.</span></li>
+      </ul>
+      <h3>4.2 Settlement of advances</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>Anyone who takes an advance from the organisation must settle it, with clearance documents, within 30 days of the date it was taken.</span></li>
+      </ul>
+    </section>
+
+    <section class="chapter" id="ch5" aria-labelledby="ch5-title">
+      <h2 id="ch5-title"><span class="num">Chapter 5</span>Procurement Management</h2>
+      <h3>5.1 Formation of the Procurement Committee</h3>
+      <p>(a) The Executive Committee will form a Procurement Committee as follows:</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;left:-9999px">Procurement Committee</caption>
+          <thead><tr><th scope="col">Position</th><th scope="col">Role</th></tr></thead>
+          <tbody>
+            <tr><td>One Executive Committee member chosen by the Executive Committee</td><td>Coordinator</td></tr>
+            <tr><td>One secretariat member chosen by the Executive Committee</td><td>Member</td></tr>
+            <tr><td>Executive Director</td><td>Member</td></tr>
+            <tr><td>Project Chief of the project concerned</td><td>Member</td></tr>
+            <tr><td>Supply chain coordinator / logistics officer</td><td>Member Secretary</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The Procurement Committee may invite other relevant people as experts or invitees when needed.</p>
+      <h3>5.2 Procurement process</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>The finance and administration officer, with the program coordinator/chief of the project, prepares the annual, half-yearly or quarterly procurement plan for goods and services needed by projects/programs and for the organisation's internal use. It is submitted to the supply chain/logistics section, which takes it to the Procurement Committee after consulting the Finance and Administration Chief and Executive Director. Requests for goods or services go to the supply chain/logistics section, which purchases according to the organisation's procurement thresholds.</span></li>
+      </ul>
+      <p><strong>(b)–(f) Purchase method by value:</strong></p>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">Purchase method by value of goods or services</caption>
+          <thead><tr><th scope="col">Value of goods/services (Rs)</th><th scope="col">Method</th></tr></thead>
+          <tbody>
+            <tr><td class="num">Up to 10,000</td><td>Direct purchase on cash/bill basis</td></tr>
+            <tr><td class="num">10,001 – 100,000</td><td>Single quotation from a firm or supplier</td></tr>
+            <tr><td class="num">100,001 – 300,000</td><td>At least 3 ordinary quotations, by the Procurement Committee</td></tr>
+            <tr><td class="num">300,001 – 3,500,000 (lump sum)</td><td>Sealed quotations, by the Procurement Committee</td></tr>
+            <tr><td class="num">Above 3,500,000</td><td>Tender (bid) process, by the Procurement Committee</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="items">
+        <li><b>(g)</b><span>The same rules apply to consultancy services and construction work.</span></li>
+        <li><b>(h)</b><span>When goods or services are submitted to the accounts section for payment, the following must be certified and attached before a payment order is issued: the purchase request form, the Procurement Committee's purchase decision, a properly issued call for quotations, the decision copy or comparative sheet showing competition among at least 3 suppliers, the goods-received or service-completion form, and the firm's or supplier's bill. The accounts section may then pay.</span></li>
+        <li><b>(i)</b><span>Procurement Committee decisions must be approved by the Executive Committee meeting.</span></li>
+        <li><b>(j)</b><span>For any purchase from any fund, quality and specifications must be set and the lowest-price policy followed. As far as possible, quality is tested and only suitable goods or services are bought. Technical help may be used if needed.</span></li>
+        <li><b>(k)</b><span>Construction materials must meet prescribed national or international standards.</span></li>
+        <li><b>(l)</b><span>For other materials, priority is given to locally available goods; the officer designated by this policy arranges the purchase.</span></li>
+        <li><b>(m)</b><span>Goods and services bought with a donor's grant are procured as per the agreement.</span></li>
+        <li><b>(n)</b><span><strong>Tender process.</strong> Tenders must be called in the prescribed format, covering: eligibility to take part and the bidder; tender price; tender period; tender security; sealing method; final deadline; opening and evaluation method; contract method and contract format; specifications and quality, etc.</span></li>
+      </ul>
+      <h3>5.3 Procurement agreements</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>Goods and services bought through a selected quotation or tender must be purchased under a contract agreement.</span></li>
+        <li><b>(b)</b><span>If a supplier cannot deliver goods or complete a service within the agreed deadline, they may make a written request stating the reasons. If the reasons are reasonable, the officer who signed the contract may extend the deadline once. If the work is still not done within the extended deadline, action is taken under the prevailing law of Nepal.</span></li>
+      </ul>
+    </section>
+
+    <section class="chapter" id="ch6" aria-labelledby="ch6-title">
+      <h2 id="ch6-title"><span class="num">Chapter 6</span>Records, Custody and Protection of Assets</h2>
+      <h3>6.1 Classification of assets</h3>
+      <ul class="items">
+        <li><b>(a)</b><span><strong>Organisation property:</strong> all property lasting more than one year — received from the Government of Nepal, bought from the organisation's own funds, or received from donors or other sources under an agreement or as support — belongs to the organisation.</span></li>
+        <li><b>(b)</b><span><strong>Consumable goods:</strong> goods used for the organisation's purposes that are used up within one year.</span></li>
+        <li><b>(c)</b><span><strong>Other property:</strong> property owned or held by a donor or another organisation and made available to the organisation for running a specific program.</span></li>
+      </ul>
+      <h3>6.2 Records</h3>
+      <p><strong>(a) Fixed assets.</strong> Property in the organisation and its programs that is not used up immediately — land, buildings, furniture, office goods, electrical equipment — is treated as a fixed asset. Each item gets a unique code number and is recorded in a separate register. The code number includes: the organisation's short name / donor / project name / short name of the item / model number / year of purchase / item serial number / stock-book page number. Consumable goods used within a year are recorded separately. The supply chain/logistics section is fully responsible for these records.</p>
+      <p><strong>(b)</strong> The Executive Committee is responsible for keeping the legal documents of the organisation's property safe.</p>
+      <ol class="heads">
+        <li>Goods must be entered in the inventory book within 7 days of receipt and kept up to date and safe. The supply chain/logistics section is responsible for this.</li>
+        <li>Office bearers, members and staff must get approval from the Executive Director / secretariat member before using the organisation's assets for any purpose. A handover receipt in the prescribed format is required.</li>
+        <li>Staff who take custody of assets must keep them in order and working. If an item is broken or damaged through negligence, the user must repair it.</li>
+        <li>Staff who regularly use items in the office are responsible for their security. In case of accident, damage or theft, they must immediately inform the Executive Director / secretariat member designated by the Executive Committee.</li>
+        <li>The Inventory Management Committee designated by the Executive Committee is mainly responsible for checking and verifying all movable and immovable assets. It consists of:</li>
+      </ol>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">Inventory Management Committee</caption>
+          <thead><tr><th scope="col">Position</th><th scope="col">Role</th></tr></thead>
+          <tbody>
+            <tr><td>General Secretary of the Executive Committee</td><td>Coordinator</td></tr>
+            <tr><td>Secretariat member</td><td>Member</td></tr>
+            <tr><td>Executive Director</td><td>Member</td></tr>
+            <tr><td>Finance and Administration Chief</td><td>Member</td></tr>
+            <tr><td>Logistics Chief</td><td>Member Secretary</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>6.3 Inspection</h3>
+      <p>The Inventory Management Committee inspects the organisation's assets every six months. If irregularities are found, it reports them to the Executive Committee. If loss or damage is found, the Executive Committee may take action and recover the amount as recommended by the Inventory Management Committee.</p>
+      <h3>6.4 Depreciation</h3>
+      <p>Depreciation of land, buildings and other fixed assets follows the prevailing law of the Government of Nepal.</p>
+      <h3>6.5 Auction of assets</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>If any asset owned by the organisation is no longer needed, no longer usable, or cannot be made usable even after repair, the Executive Committee forms the committee below to value it. The asset may then be auctioned, sold or written off under the prevailing law of the Government of Nepal.</span></li>
+        <li><b>(b)</b><span>The Auction, Sale and Write-off Committee:</span></li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">Auction, Sale and Write-off Committee</caption>
+          <thead><tr><th scope="col">Position</th><th scope="col">Role</th></tr></thead>
+          <tbody>
+            <tr><td>Secretary of the organisation</td><td>Coordinator</td></tr>
+            <tr><td>Secretariat member</td><td>Member</td></tr>
+            <tr><td>Executive Director</td><td>Member</td></tr>
+            <tr><td>Supply chain coordinator</td><td>Member Secretary</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>6.6 Write-off of assets</h3>
+      <p>If assets are stolen, lost or damaged in the course of the organisation's work, the Inventory Management Committee investigates. If there is a valid reason and the committee recommends it, the Executive Committee may write off the loss.</p>
+    </section>
+
+    <section class="chapter" id="ch7" aria-labelledby="ch7-title">
+      <h2 id="ch7-title"><span class="num">Chapter 7</span>Audit</h2>
+      <h3>7.1 Audit arrangements</h3>
+      <p>The organisation's accounts are audited both externally and internally.</p>
+      <p><strong>(a) Internal Audit Committee.</strong> To check the accounts of all bank accounts owned by the organisation, an Internal Audit Committee is formed as follows:</p>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">Internal Audit Committee</caption>
+          <thead><tr><th scope="col">Position</th><th scope="col">Role</th></tr></thead>
+          <tbody>
+            <tr><td>One person designated by the Executive Committee</td><td>Coordinator</td></tr>
+            <tr><td>Executive Director</td><td>Member</td></tr>
+            <tr><td>Finance and Administration Chief</td><td>Member</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>(a.1) Internal audit.</strong> The Internal Audit Committee must audit the organisation's internal accounts and project/program accounts once every year, before the final audit. If needed, an internal audit may be done at any time with Executive Committee approval. After the audit, the committee prepares a report and presents it to the Executive Committee meeting for action.</p>
+      <h4>(b) Final audit</h4>
+      <ol class="heads">
+        <li>The annual final audit is carried out by an auditor recognised by the Government of Nepal. The Executive Committee appoints the auditor from the roster of listed auditors.</li>
+        <li>The audit must be completed by the end of Ashoj (mid-October) after the fiscal year ends. The final audit report may be shared with target groups and stakeholders as needed.</li>
+        <li>If the audit report shows shortcomings, weaknesses or irregularities, clarification is sought from the party concerned. If it is not satisfactory, the Executive Committee takes the necessary action.</li>
+        <li>The Finance and Administration Chief is responsible for preparing and providing all documents, records and details the auditor asks for. On the Executive Committee's direction, the Finance and Administration Chief prepares and carries out an improvement plan for the auditor's comments, and submits it to the Executive Committee through the Executive Director.</li>
+      </ol>
+      <p><strong>(c) Public / social audit.</strong> To ensure transparency and accountability of the organisation's programs, public and social audits are held at the settlement, village and district levels.</p>
+      <h3>7.2 Forms used for accounting</h3>
+      <p>The forms used for accounting are those issued by the Executive Committee, as listed in the annex.</p>
+    </section>
+
+    <section class="chapter" id="ch8" aria-labelledby="ch8-title">
+      <h2 id="ch8-title"><span class="num">Chapter 8</span>Interpretation and Amendment</h2>
+      <h3>8.1 Interpretation and amendment</h3>
+      <ul class="items">
+        <li><b>(a)</b><span>If the financial administration policy becomes impractical or flawed over time, the General Assembly may amend it. If an urgent fix is needed and the General Assembly cannot meet soon, the Executive Committee may decide and issue a policy for up to one year.</span></li>
+        <li><b>(b)</b><span>If anything in this policy is unclear or has a double meaning, the Executive Committee may interpret it and reach a conclusion, which is final.</span></li>
+        <li><b>(c)</b><span>Office bearers, members and staff who violate this policy will face action under the organisation's policies and rules.</span></li>
+      </ul>
+    </section>
+
+    <p class="note"><strong>Translator's note:</strong> Nepali dates use the Bikram Sambat calendar (2072 BS ≈ 2015 AD; 2082 BS ≈ 2025 AD). "Rs" means Nepali rupees.</p>
+
+    <div class="back">
+      <a href="../index.html#policies">&larr; Back to all policies</a>
+      <a class="to-top" href="#policy">Back to top &uarr;</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

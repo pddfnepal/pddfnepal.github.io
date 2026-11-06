@@ -9,22 +9,28 @@
     "updated_ne": ""
   },
   {
-    "title": "Financial Management Policy",
-    "description": "How funds are received, approved, spent, recorded and audited.",
-    "file": "",
-    "updated": "",
-    "title_ne": "आर्थिक व्यवस्थापन नीति",
-    "description_ne": "रकम प्राप्ति, स्वीकृति, खर्च, लेखाङ्कन र लेखापरीक्षणको तरिका।",
-    "updated_ne": ""
+    "title": "Financial Administration Policy",
+    "description": "How funds are received, approved, spent, recorded and audited: petty cash, bank accounts, budgets, procurement limits, assets and audit.",
+    "file": "/uploads/policies/financial-administration-policy-2072-second-amendment-2082.pdf",
+    "updated": "2072, Second Amendment 2082",
+    "title_ne": "आर्थिक प्रशासन नीति",
+    "description_ne": "रकम कसरी प्राप्त, स्वीकृत, खर्च, लेखाङ्कन र लेखापरीक्षण गरिन्छ: सानो नगद, बैंक खाता, बजेट, खरिद सीमा, सम्पत्ति र लेखापरीक्षण।",
+    "updated_ne": "२०७२, दोस्रो संशोधन २०८२",
+    "file_ne": "/uploads/policies/financial-administration-policy-2072-second-amendment-2082-ne.pdf",
+    "read": "/policies/financial-administration-policy.html",
+    "read_ne": "/policies/financial-administration-policy-ne.html"
   },
   {
-    "title": "Personnel Policy",
-    "description": "Recruitment, staff rights and duties, leave and conduct of staff.",
-    "file": "",
-    "updated": "",
-    "title_ne": "कर्मचारी नीति",
-    "description_ne": "कर्मचारी भर्ना, अधिकार र कर्तव्य, बिदा र आचरण।",
-    "updated_ne": ""
+    "title": "Personnel Administration Policy",
+    "description": "Staff structure and recruitment, salary scale and allowances, travel, conduct, disciplinary action, office hours and leave, performance and delegation of authority.",
+    "file": "/uploads/policies/personnel-administration-policy-2072-second-amendment-2082.pdf",
+    "updated": "2072, Second Amendment 2082",
+    "title_ne": "कर्मचारी प्रशासन नीति",
+    "description_ne": "कर्मचारी संरचना र पदपूर्ति, तलबमान र भत्ता, भ्रमण, आचरण, सजाय, कार्यालय समय र बिदा, कार्य सम्पादन तथा अधिकार प्रत्यायोजन।",
+    "updated_ne": "२०७२, दोस्रो संशोधन २०८२",
+    "file_ne": "/uploads/policies/personnel-administration-policy-2072-second-amendment-2082-ne.pdf",
+    "read": "/policies/personnel-administration-policy.html",
+    "read_ne": "/policies/personnel-administration-policy-ne.html"
   },
   {
     "title": "Anti-Fraud and Anti-Corruption Policy",

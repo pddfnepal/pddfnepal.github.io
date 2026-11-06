@@ -173,6 +173,15 @@ content:
       - name: file
         label: Policy document (PDF, optional)
         type: file
+      - name: file_ne
+        label: नीतिको PDF (नेपाली, optional)
+        type: file
+      - name: read
+        label: Web page version (English), e.g. /policies/financial-administration-policy.html
+        type: string
+      - name: read_ne
+        label: वेब पेज (नेपाली), e.g. /policies/financial-administration-policy-ne.html
+        type: string
       - name: updated
         label: Last updated (English), e.g. Kartik 2083
         type: string
