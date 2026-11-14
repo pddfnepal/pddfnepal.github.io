@@ -42,12 +42,15 @@
     "updated_ne": ""
   },
   {
-    "title": "Code of Conduct",
-    "description": "The standards of behaviour expected from board members, staff and volunteers.",
-    "file": "",
-    "updated": "",
-    "title_ne": "आचारसंहिता",
-    "description_ne": "कार्यसमिति सदस्य, कर्मचारी र स्वयंसेवकबाट अपेक्षित आचरणका मापदण्ड।",
-    "updated_ne": ""
+    "title": "Code of Conduct and Internal Procedure",
+    "description": "Our values, the conduct expected of office bearers, members, staff and volunteers, safeguarding against harassment, confidentiality, money and property, and how to make a complaint.",
+    "file": "/uploads/policies/code-of-conduct-2083.pdf",
+    "updated": "2083",
+    "title_ne": "आचारसंहिता तथा आन्तरिक कार्यविधि",
+    "description_ne": "हाम्रा मूल्य, पदाधिकारी, सदस्य, कर्मचारी र स्वयंसेवकको आचरण, उत्पीडनबाट सुरक्षा, गोपनीयता, आर्थिक तथा सम्पत्ति व्यवस्थापन, र उजुरी गर्ने तरिका।",
+    "updated_ne": "२०८३",
+    "file_ne": "/uploads/policies/code-of-conduct-2083-ne.pdf",
+    "read": "/policies/code-of-conduct.html",
+    "read_ne": "/policies/code-of-conduct-ne.html"
   }
 ]

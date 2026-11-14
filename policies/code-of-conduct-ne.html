@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>आचारसंहिता तथा आन्तरिक कार्यविधि</title>
+<link rel="icon" href="../images/logo-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<style>
+/* Layout: a policy document page in the website's colours. Header band, contents list, then numbered chapters with readable tables. */
+:root {
+  --bg: #f3f9fd; --surface: #ffffff; --ink: #0b2236; --muted: #415468; --line: #cfe3f1;
+  --blue: #005a9e; --logo-blue: #0072b2; --sky: #eaf5fc; --red: #c8102e; --navy: #063a63;
+  --band: linear-gradient(90deg, #063a63 0%, #0072b2 100%);
+  --font-display: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.75; }
+a { color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid #ffc21a; outline-offset: 2px; border-radius: 4px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 50rem; margin: 0 auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--red); color: #fff; padding: 0.6rem 1rem; border-radius: 8px; font-weight: 700; z-index: 5; }
+.skip:focus { top: 0.6rem; }
+
+.top { background: var(--band); color: #fff; border-bottom: 5px solid var(--red); }
+.top-row { display: flex; align-items: center; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+.top-row img { width: 3.6rem; height: 3.6rem; border-radius: 50%; background: #fff; flex: none; }
+.top-row .org { display: grid; line-height: 1.3; margin-right: auto; min-width: 0; }
+.top-row .org strong { font-family: var(--font-display); font-size: 1.05rem; }
+.top-row .org span { font-size: 0.9rem; color: #d6e6ff; }
+.top-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.pill { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.pill.light { background: #fff; color: #063a63; }
+.pill.ghost { color: #fff; border: 2px solid rgba(255,255,255,0.7); }
+.pill svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.title { padding-block: 1.6rem 2.2rem; }
+.title p { margin: 0; color: #ffd6dc; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.title h1 { font-family: var(--font-display); font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.2; margin: 0.4rem 0 0.6rem; text-wrap: balance; }
+.title .meta { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.title .meta span { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 0.1rem 0.8rem; font-size: 0.92rem; }
+
+main { padding-block: 2rem 4rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.toc { margin-bottom: 2rem; }
+.toc h2 { font-family: var(--font-display); font-size: 1.2rem; margin: 0 0 0.6rem; }
+.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2rem; }
+.toc li { break-inside: avoid; padding: 0.15rem 0; }
+@media (max-width: 40rem) { .toc ol { columns: 1; } .card { padding: 1.2rem 1.1rem; } }
+
+section.chapter { margin-top: 2.6rem; }
+section.chapter > h2 { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.3; margin: 0 0 1rem; padding-bottom: 0.6rem; border-bottom: 3px solid var(--line); display: flex; gap: 0.7rem; align-items: baseline; }
+section.chapter > h2 .num { flex: none; background: var(--logo-blue); color: #fff; border-radius: 10px; font-size: 0.95rem; padding: 0.15rem 0.6rem; }
+h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 1.8rem 0 0.5rem; color: var(--blue); }
+h4 { font-family: var(--font-display); font-size: 1.02rem; margin: 1.3rem 0 0.4rem; }
+p { margin: 0.5rem 0; }
+ul.items { list-style: none; margin: 0.4rem 0; padding: 0; display: grid; gap: 0.45rem; }
+ul.items > li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); }
+ul.items > li > b { color: var(--blue); }
+ol.heads { margin: 0.4rem 0; padding-left: 1.8rem; display: grid; gap: 0.35rem; }
+.table-wrap { overflow-x: auto; margin: 0.8rem 0 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 22rem; }
+th, td { text-align: left; padding: 0.7rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { background: var(--sky); font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+tbody tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note { margin-top: 2.6rem; background: var(--sky); border-left: 5px solid var(--logo-blue); border-radius: 12px; padding: 1rem 1.2rem; color: var(--muted); }
+.back { margin-top: 2.4rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.to-top { font-weight: 700; }
+@media print {
+  .top-actions, .back, .skip { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; font-family: "Atkinson Hyperlegible", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  h1, h2, h3, h4, .top-row .org strong { font-family: "Lexend", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  .top { background: #063a63 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card, .table-wrap { border-color: #bbb; }
+  section.chapter { break-before: auto; }
+  h2, h3, h4 { break-after: avoid; }
+  tr, ul.items > li { break-inside: avoid; }
+  .toc ol { columns: 2; }
+}
+
+html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Atkinson Hyperlegible", sans-serif; line-height: 1.85; }
+html[lang="ne"] h1, html[lang="ne"] h2, html[lang="ne"] h3, html[lang="ne"] h4 { font-family: "Noto Sans Devanagari", "Lexend", sans-serif; }
+p.item { padding-left: 2.2rem; text-indent: -2.2rem; }
+p.lead { font-weight: 700; }
+.org { display: grid; justify-items: center; gap: 0.5rem; margin: 1.2rem 0 1.6rem; text-align: center; }
+.org .lvl { background: var(--surface); border: 2px solid var(--logo-blue); border-radius: 12px; padding: 0.55rem 1rem; font-weight: 700; max-width: 100%; }
+.org .lvl.top { background: var(--logo-blue); color: #fff; }
+.org .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.org .row .lvl { border-color: var(--line); font-weight: 600; }
+.org .arrow { color: var(--red); font-size: 1.2rem; line-height: 1; }
+.org .subs { text-align: left; background: var(--sky); border-radius: 12px; padding: 0.8rem 1.2rem; }
+.org .subs ol { margin: 0.3rem 0 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+@media (max-width: 40rem) { .org .subs ol { columns: 1; } }
+table td, table th { font-size: 0.95rem; }
+.salary table { min-width: 52rem; }
+.salary td.q { min-width: 18rem; }
+.salary td.n { white-space: nowrap; }
+.salary td:nth-child(2) { white-space: normal; min-width: 9rem; }
+.salary tr.group th { background: var(--sky); color: var(--blue); text-align: left; }
+@media print {
+  .salary table { min-width: 0; font-size: 8pt; table-layout: fixed; width: 100%; }
+  .salary td, .salary th { padding: 0.3rem 0.35rem; }
+  .salary th { font-size: 7.5pt; line-height: 1.3; overflow-wrap: normal; }
+  .salary td.q { min-width: 0; white-space: normal; }
+  .salary td.n { white-space: nowrap; }
+  .salary td:nth-child(2) { min-width: 0; white-space: normal; }
+  .salary th:nth-child(1) { width: 5%; } .salary th:nth-child(2) { width: 16%; } .salary th:nth-child(3) { width: 6%; } .salary th:nth-child(4) { width: 29%; }
+  .salary th:nth-child(5), .salary th:nth-child(6), .salary th:nth-child(7), .salary th:nth-child(8) { width: 11%; }
+  .salary tr.group th { width: auto; }
+}
+@media print { html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Lohit Devanagari", "FreeSans", sans-serif; } }
+
+ul.bul { margin: 0.4rem 0 0.6rem; padding-left: 1.4rem; display: grid; gap: 0.3rem; }
+.annex { margin-top: 2.6rem; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--red); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.annex h2 { font-size: 1.35rem; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: baseline; }
+.annex h2 .num { background: var(--red); color: #fff; border-radius: 10px; font-size: 0.9rem; padding: 0.15rem 0.6rem; }
+.annex p { white-space: pre-line; }
+.fields { display: grid; gap: 0.9rem; margin: 1.2rem 0; max-width: 34rem; }
+.fields div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.6rem; align-items: end; }
+.fields span { font-weight: 700; }
+.fields i { border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; }
+.sign { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin: 1.4rem 0; }
+.sign div { display: grid; gap: 0.7rem; }
+.sign strong { font-size: 1.05rem; }
+.sign i { display: block; border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; font-style: normal; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 40rem) { .sign { grid-template-columns: minmax(0, 1fr); } .fields div { grid-template-columns: minmax(0, 1fr); } .annex { padding: 1.2rem 1.1rem; } }
+@media print { .annex { break-before: page; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#policy">नीतिको पाठमा जानुहोस्</a>
+<header class="top gutter">
+  <div class="wrap top-row">
+    <img src="../images/logo-small.jpg" alt="" width="96" height="96">
+    <span class="org"><strong>पञ्चकोशी अपाङ्गता विकास मञ्च</strong><span>दैलेख, कर्णाली प्रदेश, नेपाल</span></span>
+    <nav class="top-actions" aria-label="पृष्ठका विकल्पहरू">
+      <a class="pill ghost" href="../index.html#policies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>सबै नीतिहरू</a>
+      <a class="pill ghost" href="code-of-conduct.html" lang="en">English</a>
+      <a class="pill light" href="../uploads/policies/code-of-conduct-2083-ne.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>PDF डाउनलोड</a>
+    </nav>
+  </div>
+  <div class="wrap title">
+    <p>नीति दस्तावेज</p>
+    <h1>आचारसंहिता तथा आन्तरिक कार्यविधि, २०८३</h1>
+    <div class="meta"><span>पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेख</span><span>१५ परिच्छेद, २ अनुसूची</span><span>मूल नेपाली प्रति</span></div>
+  </div>
+</header>
+<main id="policy" class="gutter">
+  <div class="wrap">
+    <nav class="card toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">विषयसूची</h2>
+      <ol><li><a href="#s2">प्रारम्भिक</a></li><li><a href="#s25">आचारसंहिताका आधारभूत सिद्धान्त</a></li><li><a href="#s43">पदाधिकारी तथा सदस्यको आचरण</a></li><li><a href="#s61">लैङ्गिक समानता तथा हिंसा–उत्पीडन नियन्त्रण</a></li><li><a href="#s74">गोपनीयता तथा व्यक्तिगत विवरणको संरक्षण</a></li><li><a href="#s81">आर्थिक तथा सम्पत्ति व्यवस्थापन</a></li><li><a href="#s94">बैठक तथा निर्णय प्रक्रिया</a></li><li><a href="#s102">कर्मचारी तथा स्वयंसेवकको आचारसंहिता</a></li><li><a href="#s113">अपाङ्गता–मैत्री तथा समावेशी कार्य वातावरण</a></li><li><a href="#s125">सामाजिक सञ्जाल तथा सञ्चार आचारसंहिता</a></li><li><a href="#s134">उजुरी, गुनासो तथा छानबिन</a></li><li><a href="#s147">अनुशासन तथा कारबाही</a></li><li><a href="#s161">अभिलेख तथा प्रशासनिक व्यवस्था</a></li><li><a href="#s173">संशोधन, व्याख्या तथा बचाउ</a></li><li><a href="#s180">विविध</a></li><li><a href="#s185">अनुसूची–१: आचारसंहिता पालना गर्ने प्रतिबद्धता–पत्र</a></li><li><a href="#s189">अनुसूची–२: आचारसंहिता उल्लङ्घनसम्बन्धी उजुरीको सामान्य ढाँचा</a></li><li><a href="#s195">अनुमोदन</a></li></ol>
+    </nav>
+    <section class="card" id="preamble"><h3>प्रस्तावना</h3><p>अपाङ्गता भएका व्यक्तिहरूको अधिकार, सम्मान, समानता, आत्मनिर्भरता, सहभागिता, समावेशीकरण तथा सामाजिक न्यायको प्रवर्द्धन गर्ने उद्देश्यले स्थापित पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेखलाई सुशासन, पारदर्शिता, जवाफदेहिता, निष्पक्षता, मर्यादा र प्रभावकारी व्यवस्थापनका आधारमा सञ्चालन गर्न यो आचारसंहिता तथा आन्तरिक कार्यविधि, २०८३ तयार गरी लागू गरिएको छ। संस्थाका पदाधिकारी, कार्यसमिति सदस्य, कर्मचारी, स्वयंसेवक, साधारण सदस्य, सल्लाहकार, प्रतिनिधि तथा संस्थाको तर्फबाट कार्य गर्ने सबै व्यक्तिले संस्थाको विधान, प्रचलित कानुन, संस्थागत निर्णय तथा यस आचारसंहिताको पालना गर्नुपर्नेछ।</p><p>यस आचारसंहिताले संस्थाभित्र हुने कार्य, व्यवहार, जिम्मेवारी, अधिकार, अनुशासन, आर्थिक पारदर्शिता, गोपनीयता, लैङ्गिक समानता, अपाङ्गता–मैत्री व्यवहार, उजुरी व्यवस्थापन तथा आन्तरिक अनुशासनसम्बन्धी विषयलाई व्यवस्थित गर्नेछ।</p></section>
+    <section class="chapter" id="s2"><h2><span class="num">परिच्छेद–१</span>प्रारम्भिक</h2><h3>१. संक्षिप्त नाम र प्रारम्भ</h3><p class="item">१.१ यस दस्तावेजको नाम पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेखको आचारसंहिता तथा आन्तरिक कार्यविधि, २०८३ रहनेछ।</p><p class="item">१.२ यो कार्यविधि संस्थाको साधारणसभा वा अधिकारप्राप्त निकायबाट स्वीकृत भएको मितिदेखि लागू हुनेछ।</p><h3>२. उद्देश्य</h3><p>यस कार्यविधिका उद्देश्य देहायबमोजिम रहेका छन्:</p><p class="item">क. संस्थाको कामकारबाहीलाई व्यवस्थित, पारदर्शी, जवाफदेही र प्रभावकारी बनाउने।</p><p class="item">ख. संस्थाका पदाधिकारी, सदस्य तथा कर्मचारीको आचरण र जिम्मेवारी स्पष्ट गर्ने।</p><p class="item">ग. अपाङ्गता भएका व्यक्तिहरूको अधिकार, गरिमा र आत्मसम्मानको संरक्षण गर्ने।</p><p class="item">घ. संस्थाभित्र हुने भेदभाव, हिंसा, दुर्व्यवहार, शोषण तथा उत्पीडन रोक्ने।</p><p class="item">ङ. संस्थाको स्रोत, साधन र सम्पत्तिको उचित प्रयोग सुनिश्चित गर्ने।</p><p class="item">च. संस्थाभित्र अनुशासन, पारस्परिक सम्मान र सहकार्यको वातावरण निर्माण गर्ने।</p><p class="item">छ. संस्थाको सुशासन र संस्थागत विश्वसनीयता कायम गर्ने।</p><h3>३. लागू हुने</h3><p>यो आचारसंहिता तथा कार्यविधि संस्थाका सम्पूर्ण पदाधिकारी, कार्यसमिति सदस्य, साधारण सदस्य, कर्मचारी, स्वयंसेवक, सल्लाहकार तथा संस्थाको तर्फबाट जिम्मेवारी प्राप्त गरी कार्य गर्ने व्यक्तिमा लागू हुनेछ।</p><h3>४. परिभाषा</h3><p>यस कार्यविधिमा, विषय वा प्रसङ्गले अर्को अर्थ नलागेमा:</p><p class="item">“संस्था” भन्नाले पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेखलाई सम्झनुपर्छ।</p><p class="item">“पदाधिकारी” भन्नाले अध्यक्ष, उपाध्यक्ष, सचिव, कोषाध्यक्ष तथा विधानबमोजिमका अन्य पदाधिकारीलाई सम्झनुपर्छ।</p><p class="item">“कार्यसमिति” भन्नाले संस्थाको विधानअनुसार गठन भएको कार्यसमितिलाई सम्झनुपर्छ।</p><p class="item">“सदस्य” भन्नाले संस्थाको विधानअनुसार सदस्यता प्राप्त व्यक्तिलाई सम्झनुपर्छ।</p><p class="item">“कर्मचारी” भन्नाले संस्थामा पारिश्रमिक वा करारमा रही काम गर्ने व्यक्तिलाई सम्झनुपर्छ।</p><p class="item">“लाभग्राही” भन्नाले संस्थाका कार्यक्रम वा सेवाबाट प्रत्यक्ष वा अप्रत्यक्ष रूपमा लाभ प्राप्त गर्ने व्यक्तिलाई सम्झनुपर्छ।</p></section><section class="chapter" id="s25"><h2><span class="num">परिच्छेद–२</span>आचारसंहिताका आधारभूत सिद्धान्त</h2><h3>५. संस्थाका आधारभूत मूल्य र मान्यता</h3><p>संस्थाका सम्पूर्ण कार्य देहायका मूल्य र मान्यतामा आधारित हुनेछन्:</p><p class="item">१. मानव अधिकार र मानव मर्यादा।</p><p class="item">२. समानता र गैर–भेदभाव।</p><p class="item">३. समावेशिता र सहभागिता।</p><p class="item">४. पारदर्शिता र जवाफदेहिता।</p><p class="item">५. इमानदारी र निष्पक्षता।</p><p class="item">६. लोकतान्त्रिक निर्णय प्रक्रिया।</p><p class="item">७. गोपनीयता र व्यक्तिगत सम्मान।</p><p class="item">८. लैङ्गिक समानता।</p><p class="item">९. अपाङ्गता–मैत्री व्यवहार।</p><p class="item">१०. सामाजिक न्याय र उत्तरदायित्व।</p><h3>६. गैर–भेदभाव</h3><p>संस्थाले जात, जातीयता, धर्म, लिङ्ग, उमेर, भाषा, भौगोलिक क्षेत्र, आर्थिक अवस्था, राजनीतिक विचार, अपाङ्गताको प्रकार वा अन्य कुनै आधारमा भेदभाव गर्ने छैन। सबै व्यक्तिलाई समान सम्मान, अवसर र संस्थागत सेवामा पहुँच प्रदान गरिनेछ।</p><h3>७. सम्मान र मर्यादा</h3><p>संस्थासँग सम्बन्धित प्रत्येक व्यक्तिले अरूको आत्मसम्मान, व्यक्तिगत स्वतन्त्रता, गोपनीयता र मर्यादाको सम्मान गर्नुपर्नेछ।</p><p>कसैलाई होच्याउने, अपमान गर्ने, गाली गर्ने, उपहास गर्ने वा मानसिक दबाब दिने कार्य निषेध हुनेछ।</p></section><section class="chapter" id="s43"><h2><span class="num">परिच्छेद–३</span>पदाधिकारी तथा सदस्यको आचरण</h2><h3>८. पदाधिकारीको कर्तव्य</h3><p>पदाधिकारीले:</p><p class="item">क. संस्थाको विधान तथा निर्णयको पालना गर्नुपर्नेछ।</p><p class="item">ख. संस्थाको हितलाई व्यक्तिगत स्वार्थभन्दा माथि राख्नुपर्नेछ।</p><p class="item">ग. आफ्नो जिम्मेवारी इमानदारीपूर्वक निर्वाह गर्नुपर्नेछ।</p><p class="item">घ. संस्थाको स्रोत तथा सम्पत्तिको संरक्षण गर्नुपर्नेछ।</p><p class="item">ङ. सदस्य तथा लाभग्राहीसँग मर्यादित व्यवहार गर्नुपर्नेछ।</p><p class="item">च. संस्थाको गोपनीय सूचना सुरक्षित राख्नुपर्नेछ।</p><h3>९. सदस्यको आचरण</h3><p>प्रत्येक सदस्यले:</p><p class="item">क. संस्थाको विधान तथा निर्णयको सम्मान गर्ने।</p><p class="item">ख. अन्य सदस्यको विचार र अधिकारको सम्मान गर्ने।</p><p class="item">ग. संस्थाको प्रतिष्ठामा आँच आउने कार्य नगर्ने।</p><p class="item">घ. संस्थाको नाम दुरुपयोग नगर्ने।</p><p class="item">ङ. संस्थाको सम्पत्ति वा स्रोतको दुरुपयोग नगर्ने।</p><h3>१०. हितको द्वन्द्व</h3><p>कुनै पदाधिकारी वा सदस्यको व्यक्तिगत, पारिवारिक वा आर्थिक स्वार्थ संस्थाको निर्णयसँग जोडिएको भए त्यस्तो विषयमा सम्बन्धित व्यक्तिले पूर्व जानकारी गराउनुपर्नेछ। आवश्यक अवस्थामा त्यस्तो व्यक्तिलाई सम्बन्धित निर्णय प्रक्रियाबाट अलग राख्न सकिनेछ।</p></section><section class="chapter" id="s61"><h2><span class="num">परिच्छेद–४</span>लैङ्गिक समानता तथा हिंसा–उत्पीडन नियन्त्रण</h2><h3>११. लैङ्गिक समानता</h3><p>संस्थाले महिला, पुरुष तथा लैङ्गिक विविधता भएका सबै व्यक्तिलाई समान सम्मान र अवसर प्रदान गर्नेछ।</p><h3>१२. यौन उत्पीडन निषेध</h3><p>संस्थामा देहायका कार्य निषेध हुनेछन्:</p><p class="item">क. अनावश्यक यौनजन्य टिप्पणी वा संकेत।</p><p class="item">ख. अनावश्यक शारीरिक स्पर्श।</p><p class="item">ग. यौनजन्य सन्देश वा सामग्री पठाउने।</p><p class="item">घ. पद वा प्रभावको दुरुपयोग गरी यौनजन्य दबाब दिने।</p><p class="item">ङ. असहज वा अपमानजनक यौनजन्य वातावरण सिर्जना गर्ने।</p><h3>१३. हिंसा तथा दुर्व्यवहार निषेध</h3><p>कुनै पनि सदस्य, कर्मचारी वा लाभग्राहीमाथि शारीरिक, मानसिक, यौन वा आर्थिक हिंसा तथा दुर्व्यवहार गर्न पाइने छैन।</p><p>बालबालिका, महिला तथा बढी जोखिममा रहेका अपाङ्गता भएका व्यक्तिको सुरक्षा र सम्मानमा विशेष ध्यान दिइनेछ।</p></section><section class="chapter" id="s74"><h2><span class="num">परिच्छेद–५</span>गोपनीयता तथा व्यक्तिगत विवरणको संरक्षण</h2><h3>१४. गोपनीयता</h3><p>संस्थाले सदस्य, कर्मचारी तथा लाभग्राहीसँग सम्बन्धित व्यक्तिगत र संवेदनशील जानकारी सुरक्षित राख्नेछ।</p><h3>१५. फोटो तथा भिडियो प्रयोग</h3><p>कुनै व्यक्तिको फोटो, भिडियो, व्यक्तिगत कथा वा संवेदनशील विवरण प्रचार–प्रसार वा सामाजिक सञ्जालमा प्रयोग गर्दा सम्भव भएसम्म सम्बन्धित व्यक्तिको पूर्वसहमति लिनुपर्नेछ।</p><h3>१६. गोप्य सूचना</h3><p>पदाधिकारी, कर्मचारी वा सदस्यले संस्थाबाट प्राप्त गोप्य सूचना व्यक्तिगत लाभ वा अरूलाई हानि पुर्‍याउने उद्देश्यले प्रयोग गर्न पाउने छैन।</p></section><section class="chapter" id="s81"><h2><span class="num">परिच्छेद–६</span>आर्थिक तथा सम्पत्ति व्यवस्थापन</h2><h3>१७. आर्थिक अनुशासन</h3><p>संस्थाको आर्थिक कारोबार प्रचलित कानुन, संस्थाको विधान तथा स्वीकृत निर्णयअनुसार सञ्चालन गरिनेछ।</p><h3>१८. संस्थाको रकमको प्रयोग</h3><p>संस्थाको रकम:</p><p class="item">क. स्वीकृत कार्यक्रम तथा संस्थागत प्रयोजनमा मात्र प्रयोग गर्नुपर्नेछ।</p><p class="item">ख. व्यक्तिगत ऋण वा निजी प्रयोजनमा प्रयोग गर्न पाइने छैन।</p><p class="item">ग. उचित बिल, भर्पाई तथा प्रमाणका आधारमा खर्च गर्नुपर्नेछ।</p><h3>१९. संस्थाको सम्पत्ति</h3><p>संस्थाको चल–अचल सम्पत्ति व्यक्तिगत स्वामित्व वा निजी प्रयोजनमा प्रयोग गर्न पाइने छैन।</p><p>संस्थाको सम्पत्तिको संरक्षण गर्ने जिम्मेवारी सम्बन्धित पदाधिकारी वा कर्मचारीको हुनेछ।</p><h3>२०. आर्थिक पारदर्शिता</h3><p>संस्थाले आय–व्ययको अभिलेख व्यवस्थित राख्नेछ र विधान तथा प्रचलित नियमअनुसार लेखापरीक्षण गराउनेछ।</p></section><section class="chapter" id="s94"><h2><span class="num">परिच्छेद–७</span>बैठक तथा निर्णय प्रक्रिया</h2><h3>२१. बैठक सञ्चालन</h3><p>बैठक अध्यक्षको अध्यक्षतामा सञ्चालन हुनेछ। अध्यक्ष अनुपस्थित भएमा विधानअनुसार तोकिएको पदाधिकारीले बैठक सञ्चालन गर्नेछ।</p><h3>२२. निर्णय प्रक्रिया</h3><p>संस्थाका निर्णय विधान, प्रचलित नियम तथा लोकतान्त्रिक प्रक्रियाअनुसार गरिनेछन्।</p><p>बहुमतबाट निर्णय गर्नुपर्ने अवस्थामा उपस्थित सदस्यहरूको बहुमतलाई आधार मानिनेछ, तर विधानमा अन्यथा व्यवस्था भएको विषयमा विधानबमोजिम हुनेछ।</p><h3>२३. बैठकको अभिलेख</h3><p>बैठकका निर्णय, उपस्थित सदस्य, छलफलका मुख्य विषय तथा निर्णयहरू व्यवस्थित रूपमा माइन्युटमा अभिलेख राखिनेछ।</p></section><section class="chapter" id="s102"><h2><span class="num">परिच्छेद–८</span>कर्मचारी तथा स्वयंसेवकको आचारसंहिता</h2><h3>२४. कर्मचारीको जिम्मेवारी</h3><p>कर्मचारीले:</p><p class="item">क. तोकिएको जिम्मेवारी समयमै पूरा गर्ने।</p><p class="item">ख. संस्थाका सेवाग्राहीसँग सम्मानजनक व्यवहार गर्ने।</p><p class="item">ग. संस्थाको गोपनीयता कायम गर्ने।</p><p class="item">घ. संस्थाको स्रोत तथा उपकरणको उचित प्रयोग गर्ने।</p><p class="item">ङ. कार्यालय समय र अनुशासनको पालना गर्ने।</p><h3>२५. स्वयंसेवक</h3><p>स्वयंसेवकले संस्थाको उद्देश्य र निर्देशनअनुसार काम गर्नुपर्नेछ।</p><p>स्वयंसेवकले आफूलाई संस्थाको अधिकारप्राप्त पदाधिकारीको रूपमा प्रस्तुत गरी अनधिकृत निर्णय गर्न पाउने छैन।</p></section><section class="chapter" id="s113"><h2><span class="num">परिच्छेद–९</span>अपाङ्गता–मैत्री तथा समावेशी कार्य वातावरण</h2><h3>२६. पहुँचयोग्यता</h3><p>संस्थाले सम्भव भएसम्म कार्यालय, बैठक, तालिम तथा कार्यक्रमलाई अपाङ्गता–मैत्री बनाउनेछ।</p><h3>२७. सञ्चारमा पहुँच</h3><p>आवश्यकताअनुसार देहायका पहुँचयोग्य सञ्चार माध्यमको व्यवस्था गर्न पहल गरिनेछ:</p><ul class="bul"><li>सांकेतिक भाषा</li><li>ब्रेल</li><li>ठूलो अक्षर</li><li>सरल तथा सहज भाषा</li><li>सहयोगी व्यक्ति वा अन्य पहुँचयोग्य सञ्चार माध्यम</li></ul><h3>२८. सहभागिता</h3><p>अपाङ्गता भएका व्यक्तिहरूको नीति निर्माण, योजना तर्जुमा, कार्यक्रम सञ्चालन तथा निर्णय प्रक्रियामा अर्थपूर्ण सहभागिता सुनिश्चित गर्न संस्थाले प्रयास गर्नेछ।</p></section><section class="chapter" id="s125"><h2><span class="num">परिच्छेद–१०</span>सामाजिक सञ्जाल तथा सञ्चार आचारसंहिता</h2><h3>२९. सामाजिक सञ्जाल प्रयोग</h3><p>संस्थाको नामबाट सामाजिक सञ्जाल सञ्चालन गर्दा:</p><p class="item">क. सत्य, तथ्यमा आधारित र मर्यादित सूचना मात्र प्रकाशित गर्ने।</p><p class="item">ख. व्यक्तिको गोपनीयता र सम्मानमा असर पर्ने सामग्री प्रकाशित नगर्ने।</p><p class="item">ग. घृणा, विभेद वा हिंसा बढाउने सामग्री प्रकाशित नगर्ने।</p><p class="item">घ. संस्थाको आधिकारिक धारणा र व्यक्तिगत धारणा स्पष्ट रूपमा छुट्याउने।</p><h3>३०. संस्थाको नाम तथा लोगोको प्रयोग</h3><p>संस्थाको नाम, लोगो, लेटरहेड, छाप वा अन्य आधिकारिक सामग्री अनधिकृत रूपमा प्रयोग गर्न पाइने छैन।</p></section><section class="chapter" id="s134"><h2><span class="num">परिच्छेद–११</span>उजुरी, गुनासो तथा छानबिन</h2><h3>३१. उजुरी गर्ने अधिकार</h3><p>यस आचारसंहिताको उल्लङ्घन भएको अवस्थामा पीडित व्यक्ति वा घटनाबारे जानकारी भएको व्यक्तिले संस्थामा उजुरी गर्न सक्नेछ।</p><h3>३२. उजुरीको माध्यम</h3><p>उजुरी लिखित, मौखिक वा संस्थाले तोकेको अन्य सुरक्षित माध्यमबाट गर्न सकिनेछ।</p><p>मौखिक उजुरी प्राप्त भएमा सम्बन्धित जिम्मेवार व्यक्तिले त्यसको अभिलेख तयार गर्नुपर्नेछ।</p><h3>३३. गोपनीयता</h3><p>उजुरीकर्ताको पहिचान, उजुरीको विषय तथा छानबिनसँग सम्बन्धित संवेदनशील सूचना अनधिकृत रूपमा सार्वजनिक गरिने छैन।</p><h3>३४. प्रतिशोध निषेध</h3><p>उजुरी गरेको कारण उजुरीकर्ता, पीडित वा साक्षीलाई धम्की, दबाब, अपमान वा प्रतिशोधपूर्ण व्यवहार गर्न पाइने छैन।</p><h3>३५. छानबिन</h3><p>उजुरी प्राप्त भएपछि संस्थाले आवश्यकताअनुसार निष्पक्ष छानबिन गर्न समिति वा जिम्मेवार व्यक्ति तोक्न सक्नेछ।</p><p>छानबिन गर्दा सम्बन्धित पक्षलाई आफ्नो भनाइ राख्ने उचित अवसर दिइनेछ।</p></section><section class="chapter" id="s147"><h2><span class="num">परिच्छेद–१२</span>अनुशासन तथा कारबाही</h2><h3>३६. आचारसंहिता उल्लङ्घन</h3><p>यस आचारसंहिताको उल्लङ्घनलाई संस्थागत अनुशासनको विषय मानिनेछ।</p><h3>३७. कारबाहीका प्रकार</h3><p>उल्लङ्घनको प्रकृति र गम्भीरताअनुसार देहायका कारबाही गर्न सकिनेछ:</p><p class="item">क. मौखिक चेतावनी।</p><p class="item">ख. लिखित चेतावनी।</p><p class="item">ग. सुधारका लागि निर्देशन।</p><p class="item">घ. जिम्मेवारीबाट अस्थायी रूपमा हटाउने।</p><p class="item">ङ. सदस्यता निलम्बन।</p><p class="item">च. सदस्यता खारेज।</p><p class="item">छ. आवश्यक परे सम्बन्धित निकायमा कानुनी कारबाहीका लागि जानकारी गराउने।</p><h3>३८. निष्पक्ष सुनुवाइ</h3><p>कुनै व्यक्तिमाथि गम्भीर कारबाही गर्नु अघि सम्बन्धित व्यक्तिलाई आरोपबारे जानकारी दिई आफ्नो भनाइ राख्ने उचित अवसर प्रदान गरिनेछ।</p></section><section class="chapter" id="s161"><h2><span class="num">परिच्छेद–१३</span>अभिलेख तथा प्रशासनिक व्यवस्था</h2><h3>३९. अभिलेख संरक्षण</h3><p>संस्थाले देहायका अभिलेख सुरक्षित राख्नेछ:</p><ul class="bul"><li>सदस्यता अभिलेख</li><li>बैठक तथा निर्णय पुस्तिका</li><li>आर्थिक अभिलेख</li><li>कार्यक्रमसम्बन्धी अभिलेख</li><li>कर्मचारी तथा स्वयंसेवक अभिलेख</li><li>सम्पत्ति अभिलेख</li><li>उजुरी तथा छानबिनसम्बन्धी अभिलेख</li></ul><h3>४०. अभिलेखको सुरक्षा</h3><p>महत्त्वपूर्ण कागजात सुरक्षित स्थानमा राखिनेछ र आवश्यकताअनुसार डिजिटल अभिलेखसमेत सुरक्षित गरिनेछ।</p></section><section class="chapter" id="s173"><h2><span class="num">परिच्छेद–१४</span>संशोधन, व्याख्या तथा बचाउ</h2><h3>४१. संशोधन</h3><p>संस्थाको आवश्यकता, अनुभव तथा प्रचलित कानुनी व्यवस्थामा आएको परिवर्तनअनुसार यस कार्यविधिमा संशोधन गर्न सकिनेछ। संशोधन संस्थाको विधानअनुसार अधिकारप्राप्त निकायबाट स्वीकृत हुनुपर्नेछ।</p><h3>४२. व्याख्या</h3><p>यस कार्यविधिको कुनै प्रावधानको व्याख्या गर्नुपर्ने भएमा संस्थाको विधान तथा प्रचलित कानुनको अधीनमा रही कार्यसमितिले आवश्यक व्याख्या गर्न सक्नेछ।</p><h3>४३. प्रचलित कानुनसँग बाझिएमा</h3><p>यस कार्यविधिको कुनै प्रावधान प्रचलित नेपालको कानुनसँग बाझिएमा बाझिएको हदसम्म उक्त प्रावधान अमान्य हुनेछ र प्रचलित कानुनी व्यवस्था लागू हुनेछ।</p></section><section class="chapter" id="s180"><h2><span class="num">परिच्छेद–१५</span>विविध</h2><h3>४४. बाधा अड्काउ फुकाउने</h3><p>यस कार्यविधिको कार्यान्वयनमा कुनै व्यावहारिक बाधा उत्पन्न भएमा संस्थाको कार्यसमितिले संस्थाको विधान तथा प्रचलित कानुनको अधीनमा रही आवश्यक निर्णय गर्न सक्नेछ।</p><h3>४५. प्रतिबद्धता</h3><p>संस्थाका प्रत्येक पदाधिकारी, सदस्य, कर्मचारी तथा स्वयंसेवकले यस आचारसंहिताको उद्देश्य, मूल्य, मान्यता र प्रावधानको पालना गर्ने प्रतिबद्धता व्यक्त गर्नेछन्।</p></section><section class="annex" id="s185"><h2><span class="num">अनुसूची–१</span>आचारसंहिता पालना गर्ने प्रतिबद्धता–पत्र</h2><p>म ............................................................, पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेखको पदाधिकारी/सदस्य/कर्मचारी/स्वयंसेवकको हैसियतले संस्थाको आचारसंहिता तथा आन्तरिक कार्यविधि, २०८३ पढी/बुझी त्यसमा उल्लिखित प्रावधान, संस्थाको विधान तथा प्रचलित कानुनको पालना गर्ने प्रतिबद्धता गर्दछु।</p><p>संस्थाको उद्देश्य, गरिमा र प्रतिष्ठामा आँच पुग्ने कुनै कार्य नगर्ने तथा संस्थाका सदस्य, कर्मचारी र सेवाग्राहीको अधिकार, सम्मान र गोपनीयताको संरक्षण गर्ने प्रतिबद्धता गर्दछु।</p><div class="fields"><div><span>नाम:</span><i></i></div><div><span>पद/भूमिका:</span><i></i></div><div><span>हस्ताक्षर:</span><i></i></div><div><span>मिति:</span><i></i></div></div></section><section class="annex" id="s189"><h2><span class="num">अनुसूची–२</span>आचारसंहिता उल्लङ्घनसम्बन्धी उजुरीको सामान्य ढाँचा</h2><p>श्री अध्यक्षज्यू
+पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेख</p><p>विषय: आचारसंहिता उल्लङ्घनसम्बन्धी उजुरी।</p><p>महोदय,
+मिति ................................ मा .................................................... द्वारा/बाट भएको .................................................................................................................... सम्बन्धमा यस संस्थाको आचारसंहिता तथा आन्तरिक कार्यविधिअनुसार आवश्यक छानबिन तथा कारबाही गरिदिनुहुन अनुरोध गर्दछु।</p><div class="fields"><div><span>उजुरीकर्ताको नाम:</span><i></i></div><div><span>ठेगाना:</span><i></i></div><div><span>सम्पर्क नं.:</span><i></i></div><div><span>हस्ताक्षर:</span><i></i></div><div><span>मिति:</span><i></i></div></div><p>संलग्न प्रमाण/कागजात:
+१. .................................................................................
+२. .................................................................................
+३. .................................................................................</p></section><section class="annex" id="s195"><h2><span class="num">अनुमोदन</span></h2><p>यो “पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेखको आचारसंहिता तथा आन्तरिक कार्यविधि, २०८३” संस्थाको ................................................ मितिको बैठक/साधारणसभाबाट छलफल तथा निर्णय गरी स्वीकृत गरिएको छ।</p><div class="sign"><div><strong>अध्यक्ष</strong><i>नाम:</i><i>हस्ताक्षर:</i></div><div><strong>सचिव</strong><i>नाम:</i><i>हस्ताक्षर:</i></div><div><strong>कोषाध्यक्ष</strong><i>नाम:</i><i>हस्ताक्षर:</i></div></div><p>संस्थाको छाप
+............................................................</p></section>
+    
+    <div class="back">
+      <a href="../index.html#policies">&larr; सबै नीतिहरूमा फर्कनुहोस्</a>
+      <a class="to-top" href="#policy">माथि जानुहोस् &uarr;</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Code of Conduct and Internal Procedure</title>
+<link rel="icon" href="../images/logo-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<style>
+/* Layout: a policy document page in the website's colours. Header band, contents list, then numbered chapters with readable tables. */
+:root {
+  --bg: #f3f9fd; --surface: #ffffff; --ink: #0b2236; --muted: #415468; --line: #cfe3f1;
+  --blue: #005a9e; --logo-blue: #0072b2; --sky: #eaf5fc; --red: #c8102e; --navy: #063a63;
+  --band: linear-gradient(90deg, #063a63 0%, #0072b2 100%);
+  --font-display: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.75; }
+a { color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid #ffc21a; outline-offset: 2px; border-radius: 4px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 50rem; margin: 0 auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--red); color: #fff; padding: 0.6rem 1rem; border-radius: 8px; font-weight: 700; z-index: 5; }
+.skip:focus { top: 0.6rem; }
+
+.top { background: var(--band); color: #fff; border-bottom: 5px solid var(--red); }
+.top-row { display: flex; align-items: center; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+.top-row img { width: 3.6rem; height: 3.6rem; border-radius: 50%; background: #fff; flex: none; }
+.top-row .org { display: grid; line-height: 1.3; margin-right: auto; min-width: 0; }
+.top-row .org strong { font-family: var(--font-display); font-size: 1.05rem; }
+.top-row .org span { font-size: 0.9rem; color: #d6e6ff; }
+.top-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.pill { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.pill.light { background: #fff; color: #063a63; }
+.pill.ghost { color: #fff; border: 2px solid rgba(255,255,255,0.7); }
+.pill svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.title { padding-block: 1.6rem 2.2rem; }
+.title p { margin: 0; color: #ffd6dc; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.title h1 { font-family: var(--font-display); font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.2; margin: 0.4rem 0 0.6rem; text-wrap: balance; }
+.title .meta { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.title .meta span { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 0.1rem 0.8rem; font-size: 0.92rem; }
+
+main { padding-block: 2rem 4rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.toc { margin-bottom: 2rem; }
+.toc h2 { font-family: var(--font-display); font-size: 1.2rem; margin: 0 0 0.6rem; }
+.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2rem; }
+.toc li { break-inside: avoid; padding: 0.15rem 0; }
+@media (max-width: 40rem) { .toc ol { columns: 1; } .card { padding: 1.2rem 1.1rem; } }
+
+section.chapter { margin-top: 2.6rem; }
+section.chapter > h2 { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.3; margin: 0 0 1rem; padding-bottom: 0.6rem; border-bottom: 3px solid var(--line); display: flex; gap: 0.7rem; align-items: baseline; }
+section.chapter > h2 .num { flex: none; background: var(--logo-blue); color: #fff; border-radius: 10px; font-size: 0.95rem; padding: 0.15rem 0.6rem; }
+h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 1.8rem 0 0.5rem; color: var(--blue); }
+h4 { font-family: var(--font-display); font-size: 1.02rem; margin: 1.3rem 0 0.4rem; }
+p { margin: 0.5rem 0; }
+ul.items { list-style: none; margin: 0.4rem 0; padding: 0; display: grid; gap: 0.45rem; }
+ul.items > li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); }
+ul.items > li > b { color: var(--blue); }
+ol.heads { margin: 0.4rem 0; padding-left: 1.8rem; display: grid; gap: 0.35rem; }
+.table-wrap { overflow-x: auto; margin: 0.8rem 0 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 22rem; }
+th, td { text-align: left; padding: 0.7rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { background: var(--sky); font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+tbody tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note { margin-top: 2.6rem; background: var(--sky); border-left: 5px solid var(--logo-blue); border-radius: 12px; padding: 1rem 1.2rem; color: var(--muted); }
+.back { margin-top: 2.4rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.to-top { font-weight: 700; }
+@media print {
+  .top-actions, .back, .skip { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; font-family: "Atkinson Hyperlegible", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  h1, h2, h3, h4, .top-row .org strong { font-family: "Lexend", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  .top { background: #063a63 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card, .table-wrap { border-color: #bbb; }
+  section.chapter { break-before: auto; }
+  h2, h3, h4 { break-after: avoid; }
+  tr, ul.items > li { break-inside: avoid; }
+  .toc ol { columns: 2; }
+}
+
+html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Atkinson Hyperlegible", sans-serif; line-height: 1.85; }
+html[lang="ne"] h1, html[lang="ne"] h2, html[lang="ne"] h3, html[lang="ne"] h4 { font-family: "Noto Sans Devanagari", "Lexend", sans-serif; }
+p.item { padding-left: 2.2rem; text-indent: -2.2rem; }
+p.lead { font-weight: 700; }
+.org { display: grid; justify-items: center; gap: 0.5rem; margin: 1.2rem 0 1.6rem; text-align: center; }
+.org .lvl { background: var(--surface); border: 2px solid var(--logo-blue); border-radius: 12px; padding: 0.55rem 1rem; font-weight: 700; max-width: 100%; }
+.org .lvl.top { background: var(--logo-blue); color: #fff; }
+.org .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.org .row .lvl { border-color: var(--line); font-weight: 600; }
+.org .arrow { color: var(--red); font-size: 1.2rem; line-height: 1; }
+.org .subs { text-align: left; background: var(--sky); border-radius: 12px; padding: 0.8rem 1.2rem; }
+.org .subs ol { margin: 0.3rem 0 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+@media (max-width: 40rem) { .org .subs ol { columns: 1; } }
+table td, table th { font-size: 0.95rem; }
+.salary table { min-width: 52rem; }
+.salary td.q { min-width: 18rem; }
+.salary td.n { white-space: nowrap; }
+.salary td:nth-child(2) { white-space: normal; min-width: 9rem; }
+.salary tr.group th { background: var(--sky); color: var(--blue); text-align: left; }
+@media print {
+  .salary table { min-width: 0; font-size: 8pt; table-layout: fixed; width: 100%; }
+  .salary td, .salary th { padding: 0.3rem 0.35rem; }
+  .salary th { font-size: 7.5pt; line-height: 1.3; overflow-wrap: normal; }
+  .salary td.q { min-width: 0; white-space: normal; }
+  .salary td.n { white-space: nowrap; }
+  .salary td:nth-child(2) { min-width: 0; white-space: normal; }
+  .salary th:nth-child(1) { width: 5%; } .salary th:nth-child(2) { width: 16%; } .salary th:nth-child(3) { width: 6%; } .salary th:nth-child(4) { width: 29%; }
+  .salary th:nth-child(5), .salary th:nth-child(6), .salary th:nth-child(7), .salary th:nth-child(8) { width: 11%; }
+  .salary tr.group th { width: auto; }
+}
+@media print { html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Lohit Devanagari", "FreeSans", sans-serif; } }
+
+ul.bul { margin: 0.4rem 0 0.6rem; padding-left: 1.4rem; display: grid; gap: 0.3rem; }
+.annex { margin-top: 2.6rem; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--red); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.annex h2 { font-size: 1.35rem; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: baseline; }
+.annex h2 .num { background: var(--red); color: #fff; border-radius: 10px; font-size: 0.9rem; padding: 0.15rem 0.6rem; }
+.annex p { white-space: pre-line; }
+.fields { display: grid; gap: 0.9rem; margin: 1.2rem 0; max-width: 34rem; }
+.fields div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.6rem; align-items: end; }
+.fields span { font-weight: 700; }
+.fields i { border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; }
+.sign { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin: 1.4rem 0; }
+.sign div { display: grid; gap: 0.7rem; }
+.sign strong { font-size: 1.05rem; }
+.sign i { display: block; border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; font-style: normal; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 40rem) { .sign { grid-template-columns: minmax(0, 1fr); } .fields div { grid-template-columns: minmax(0, 1fr); } .annex { padding: 1.2rem 1.1rem; } }
+@media print { .annex { break-before: page; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#policy">Skip to the policy text</a>
+<header class="top gutter">
+  <div class="wrap top-row">
+    <img src="../images/logo-small.jpg" alt="" width="96" height="96">
+    <span class="org"><strong>Panchakoshi Disability Development Forum</strong><span>Dailekh, Karnali Province, Nepal</span></span>
+    <nav class="top-actions" aria-label="Page actions">
+      <a class="pill ghost" href="../index.html#policies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>All policies</a>
+      <a class="pill ghost" href="code-of-conduct-ne.html" lang="ne">नेपाली</a>
+      <a class="pill light" href="../uploads/policies/code-of-conduct-2083.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download PDF</a>
+    </nav>
+  </div>
+  <div class="wrap title">
+    <p>Policy document</p>
+    <h1>Code of Conduct and Internal Procedure 2083</h1>
+    <div class="meta"><span>Panchakoshi Disability Development Forum, Dailekh</span><span>15 chapters, 2 annexes</span><span>English translation</span></div>
+  </div>
+</header>
+<main id="policy" class="gutter">
+  <div class="wrap">
+    <nav class="card toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">Contents</h2>
+      <ol><li><a href="#s2">Preliminary</a></li><li><a href="#s25">Basic Principles of the Code of Conduct</a></li><li><a href="#s43">Conduct of Office Bearers and Members</a></li><li><a href="#s61">Gender Equality and Prevention of Violence and Harassment</a></li><li><a href="#s74">Confidentiality and Protection of Personal Information</a></li><li><a href="#s81">Financial and Property Management</a></li><li><a href="#s94">Meetings and Decision-making</a></li><li><a href="#s102">Code of Conduct for Staff and Volunteers</a></li><li><a href="#s113">Disability-friendly and Inclusive Work Environment</a></li><li><a href="#s125">Code of Conduct for Social Media and Communication</a></li><li><a href="#s134">Complaints, Grievances and Investigation</a></li><li><a href="#s147">Discipline and Action</a></li><li><a href="#s161">Records and Administration</a></li><li><a href="#s173">Amendment, Interpretation and Savings</a></li><li><a href="#s180">Miscellaneous</a></li><li><a href="#s185">Annex 1: Letter of Commitment to the Code of Conduct</a></li><li><a href="#s189">Annex 2: Standard Format for a Complaint about a Violation of the Code of Conduct</a></li><li><a href="#s195">Approval</a></li></ol>
+    </nav>
+    <section class="card" id="preamble"><h3>Preamble</h3><p>This Code of Conduct and Internal Procedure 2083 has been prepared and adopted so that Panchakoshi Disability Development Forum, Dailekh, established to promote the rights, dignity, equality, self-reliance, participation, inclusion and social justice of persons with disabilities, is run on the basis of good governance, transparency, accountability, fairness, dignity and effective management. The organisation&#x27;s office bearers, Executive Committee members, staff, volunteers, general members, advisers, representatives and everyone working on the organisation&#x27;s behalf must follow the organisation&#x27;s Statute, the prevailing law, the organisation&#x27;s decisions and this Code of Conduct.</p><p>This Code of Conduct governs work, behaviour, responsibilities, authority, discipline, financial transparency, confidentiality, gender equality, disability-friendly behaviour, complaint handling and internal discipline within the organisation.</p></section>
+    <section class="chapter" id="s2"><h2><span class="num">Chapter 1</span>Preliminary</h2><h3>1. Short title and commencement</h3><p class="item">1.1 This document shall be called the Code of Conduct and Internal Procedure 2083 of Panchakoshi Disability Development Forum, Dailekh.</p><p class="item">1.2 This procedure comes into force from the date it is approved by the organisation&#x27;s General Assembly or another authorised body.</p><h3>2. Objectives</h3><p>The objectives of this procedure are:</p><p class="item">a. To make the organisation&#x27;s work orderly, transparent, accountable and effective.</p><p class="item">b. To make clear the conduct and responsibilities of office bearers, members and staff.</p><p class="item">c. To protect the rights, dignity and self-respect of persons with disabilities.</p><p class="item">d. To prevent discrimination, violence, abuse, exploitation and harassment within the organisation.</p><p class="item">e. To ensure the proper use of the organisation&#x27;s resources, means and property.</p><p class="item">f. To build an environment of discipline, mutual respect and cooperation within the organisation.</p><p class="item">g. To maintain the organisation&#x27;s good governance and credibility.</p><h3>3. Application</h3><p>This Code of Conduct and procedure applies to all office bearers, Executive Committee members, general members, staff, volunteers and advisers of the organisation, and to anyone given responsibility to work on its behalf.</p><h3>4. Definitions</h3><p>In this procedure, unless the subject or context requires otherwise:</p><p class="item">&quot;Organisation&quot; means Panchakoshi Disability Development Forum, Dailekh.</p><p class="item">&quot;Office bearer&quot; means the Chairperson, Vice-Chairperson, Secretary, Treasurer and other office bearers under the Statute.</p><p class="item">&quot;Executive Committee&quot; means the Executive Committee formed under the organisation&#x27;s Statute.</p><p class="item">&quot;Member&quot; means a person who has membership under the organisation&#x27;s Statute.</p><p class="item">&quot;Staff&quot; means a person working for the organisation for pay or under contract.</p><p class="item">&quot;Beneficiary&quot; means a person who benefits directly or indirectly from the organisation&#x27;s programs or services.</p></section><section class="chapter" id="s25"><h2><span class="num">Chapter 2</span>Basic Principles of the Code of Conduct</h2><h3>5. The organisation&#x27;s core values and principles</h3><p>All the organisation&#x27;s work will be based on the following values and principles:</p><p class="item">1. Human rights and human dignity.</p><p class="item">2. Equality and non-discrimination.</p><p class="item">3. Inclusion and participation.</p><p class="item">4. Transparency and accountability.</p><p class="item">5. Honesty and fairness.</p><p class="item">6. Democratic decision-making.</p><p class="item">7. Confidentiality and personal respect.</p><p class="item">8. Gender equality.</p><p class="item">9. Disability-friendly behaviour.</p><p class="item">10. Social justice and responsibility.</p><h3>6. Non-discrimination</h3><p>The organisation will not discriminate on the basis of caste, ethnicity, religion, gender, age, language, geographic area, economic status, political opinion, type of disability or any other ground. Everyone will be given equal respect, opportunity and access to the organisation&#x27;s services.</p><h3>7. Respect and dignity</h3><p>Everyone connected with the organisation must respect other people&#x27;s self-respect, personal freedom, privacy and dignity.</p><p>Belittling, insulting, abusing, mocking or putting mental pressure on anyone is prohibited.</p></section><section class="chapter" id="s43"><h2><span class="num">Chapter 3</span>Conduct of Office Bearers and Members</h2><h3>8. Duties of office bearers</h3><p>Office bearers must:</p><p class="item">a. follow the organisation&#x27;s Statute and decisions;</p><p class="item">b. put the organisation&#x27;s interests above personal interests;</p><p class="item">c. carry out their responsibilities honestly;</p><p class="item">d. protect the organisation&#x27;s resources and property;</p><p class="item">e. treat members and beneficiaries with dignity;</p><p class="item">f. keep the organisation&#x27;s confidential information safe.</p><h3>9. Conduct of members</h3><p>Every member must:</p><p class="item">a. respect the organisation&#x27;s Statute and decisions;</p><p class="item">b. respect the views and rights of other members;</p><p class="item">c. not do anything that harms the organisation&#x27;s reputation;</p><p class="item">d. not misuse the organisation&#x27;s name;</p><p class="item">e. not misuse the organisation&#x27;s property or resources.</p><h3>10. Conflict of interest</h3><p>If an office bearer or member has a personal, family or financial interest connected with a decision of the organisation, they must declare it in advance. Where necessary, that person may be kept out of the decision-making on that matter.</p></section><section class="chapter" id="s61"><h2><span class="num">Chapter 4</span>Gender Equality and Prevention of Violence and Harassment</h2><h3>11. Gender equality</h3><p>The organisation will give equal respect and opportunity to women, men and people of all gender identities.</p><h3>12. Prohibition of sexual harassment</h3><p>The following are prohibited in the organisation:</p><p class="item">a. unwelcome sexual comments or gestures;</p><p class="item">b. unwelcome physical touching;</p><p class="item">c. sending sexual messages or material;</p><p class="item">d. using one&#x27;s position or influence to apply sexual pressure;</p><p class="item">e. creating an uncomfortable or degrading sexual environment.</p><h3>13. Prohibition of violence and abuse</h3><p>No physical, mental, sexual or financial violence or abuse may be committed against any member, staff member or beneficiary.</p><p>Special attention will be given to the safety and dignity of children, women and persons with disabilities who are at greater risk.</p></section><section class="chapter" id="s74"><h2><span class="num">Chapter 5</span>Confidentiality and Protection of Personal Information</h2><h3>14. Confidentiality</h3><p>The organisation will keep personal and sensitive information about members, staff and beneficiaries safe.</p><h3>15. Use of photos and videos</h3><p>Before using anyone&#x27;s photo, video, personal story or sensitive details in publicity or on social media, their prior consent must be obtained wherever possible.</p><h3>16. Confidential information</h3><p>Office bearers, staff and members may not use confidential information obtained from the organisation for personal gain or to harm others.</p></section><section class="chapter" id="s81"><h2><span class="num">Chapter 6</span>Financial and Property Management</h2><h3>17. Financial discipline</h3><p>The organisation&#x27;s financial transactions will be carried out in line with the prevailing law, the organisation&#x27;s Statute and approved decisions.</p><h3>18. Use of the organisation&#x27;s money</h3><p>The organisation&#x27;s money:</p><p class="item">a. must be used only for approved programs and organisational purposes;</p><p class="item">b. may not be used for personal loans or private purposes;</p><p class="item">c. must be spent against proper bills, receipts and evidence.</p><h3>19. The organisation&#x27;s property</h3><p>The organisation&#x27;s movable and immovable property may not be taken into personal ownership or used for private purposes.</p><p>The office bearer or staff member concerned is responsible for protecting the organisation&#x27;s property.</p><h3>20. Financial transparency</h3><p>The organisation will keep orderly records of income and expenditure and have its accounts audited in line with the Statute and prevailing rules.</p></section><section class="chapter" id="s94"><h2><span class="num">Chapter 7</span>Meetings and Decision-making</h2><h3>21. Conduct of meetings</h3><p>Meetings are chaired by the Chairperson. If the Chairperson is absent, the office bearer designated under the Statute chairs the meeting.</p><h3>22. Decision-making</h3><p>The organisation&#x27;s decisions will be made in line with the Statute, prevailing rules and democratic process.</p><p>Where a decision is made by majority, the majority of members present is the basis, except on matters for which the Statute provides otherwise.</p><h3>23. Records of meetings</h3><p>Meeting decisions, the members present and the main points of discussion will be recorded properly in the minutes.</p></section><section class="chapter" id="s102"><h2><span class="num">Chapter 8</span>Code of Conduct for Staff and Volunteers</h2><h3>24. Responsibilities of staff</h3><p>Staff must:</p><p class="item">a. complete assigned responsibilities on time;</p><p class="item">b. treat the organisation&#x27;s service users with respect;</p><p class="item">c. maintain the organisation&#x27;s confidentiality;</p><p class="item">d. use the organisation&#x27;s resources and equipment properly;</p><p class="item">e. keep to office hours and discipline.</p><h3>25. Volunteers</h3><p>Volunteers must work in line with the organisation&#x27;s objectives and instructions.</p><p>Volunteers may not present themselves as authorised office bearers of the organisation or make unauthorised decisions.</p></section><section class="chapter" id="s113"><h2><span class="num">Chapter 9</span>Disability-friendly and Inclusive Work Environment</h2><h3>26. Accessibility</h3><p>As far as possible, the organisation will make its office, meetings, trainings and programs disability-friendly.</p><h3>27. Accessible communication</h3><p>As needed, the organisation will work to provide the following accessible means of communication:</p><ul class="bul"><li>sign language</li><li>Braille</li><li>large print</li><li>plain and easy-to-understand language</li><li>a support person or other accessible means of communication</li></ul><h3>28. Participation</h3><p>The organisation will work to ensure the meaningful participation of persons with disabilities in policy-making, planning, running programs and decision-making.</p></section><section class="chapter" id="s125"><h2><span class="num">Chapter 10</span>Code of Conduct for Social Media and Communication</h2><h3>29. Use of social media</h3><p>When running social media in the organisation&#x27;s name:</p><p class="item">a. publish only true, factual and respectful information;</p><p class="item">b. do not publish material that affects a person&#x27;s privacy or dignity;</p><p class="item">c. do not publish material that promotes hatred, discrimination or violence;</p><p class="item">d. clearly separate the organisation&#x27;s official position from personal opinions.</p><h3>30. Use of the organisation&#x27;s name and logo</h3><p>The organisation&#x27;s name, logo, letterhead, seal or other official materials may not be used without authorisation.</p></section><section class="chapter" id="s134"><h2><span class="num">Chapter 11</span>Complaints, Grievances and Investigation</h2><h3>31. Right to complain</h3><p>If this Code of Conduct is violated, the person affected, or anyone who knows about the incident, may make a complaint to the organisation.</p><h3>32. How to complain</h3><p>Complaints may be made in writing, verbally, or through another safe channel set by the organisation.</p><p>When a verbal complaint is received, the responsible person must make a written record of it.</p><h3>33. Confidentiality</h3><p>The complainant&#x27;s identity, the subject of the complaint and sensitive information about the investigation will not be made public without authorisation.</p><h3>34. No retaliation</h3><p>No complainant, victim or witness may be threatened, pressured, humiliated or retaliated against because a complaint was made.</p><h3>35. Investigation</h3><p>After receiving a complaint, the organisation may, as needed, appoint a committee or responsible person to carry out a fair investigation.</p><p>During the investigation, the parties concerned will be given a fair chance to be heard.</p></section><section class="chapter" id="s147"><h2><span class="num">Chapter 12</span>Discipline and Action</h2><h3>36. Violation of the Code of Conduct</h3><p>A violation of this Code of Conduct will be treated as a matter of organisational discipline.</p><h3>37. Types of action</h3><p>Depending on the nature and seriousness of the violation, the following action may be taken:</p><p class="item">a. verbal warning;</p><p class="item">b. written warning;</p><p class="item">c. instructions for improvement;</p><p class="item">d. temporary removal from responsibilities;</p><p class="item">e. suspension of membership;</p><p class="item">f. cancellation of membership;</p><p class="item">g. if necessary, informing the relevant authorities for legal action.</p><h3>38. Fair hearing</h3><p>Before serious action is taken against anyone, they will be told about the allegation and given a fair chance to respond.</p></section><section class="chapter" id="s161"><h2><span class="num">Chapter 13</span>Records and Administration</h2><h3>39. Keeping records</h3><p>The organisation will keep the following records safe:</p><ul class="bul"><li>membership records</li><li>meeting and decision books</li><li>financial records</li><li>program records</li><li>staff and volunteer records</li><li>property records</li><li>complaint and investigation records</li></ul><h3>40. Security of records</h3><p>Important documents will be kept in a safe place, and digital records will also be kept safe as needed.</p></section><section class="chapter" id="s173"><h2><span class="num">Chapter 14</span>Amendment, Interpretation and Savings</h2><h3>41. Amendment</h3><p>This procedure may be amended in line with the organisation&#x27;s needs, experience and changes in the law. Amendments must be approved by the body authorised under the organisation&#x27;s Statute.</p><h3>42. Interpretation</h3><p>If any provision of this procedure needs interpretation, the Executive Committee may interpret it, subject to the organisation&#x27;s Statute and the prevailing law.</p><h3>43. Conflict with the law</h3><p>If any provision of this procedure conflicts with the prevailing law of Nepal, that provision is invalid to the extent of the conflict, and the law applies.</p></section><section class="chapter" id="s180"><h2><span class="num">Chapter 15</span>Miscellaneous</h2><h3>44. Removing difficulties</h3><p>If any practical difficulty arises in implementing this procedure, the Executive Committee may make the necessary decision, subject to the organisation&#x27;s Statute and the prevailing law.</p><h3>45. Commitment</h3><p>Every office bearer, member, staff member and volunteer of the organisation will commit to following the objectives, values, principles and provisions of this Code of Conduct.</p></section><section class="annex" id="s185"><h2><span class="num">Annex 1</span>Letter of Commitment to the Code of Conduct</h2><p>I, ............................................................, as an office bearer / member / staff member / volunteer of Panchakoshi Disability Development Forum, Dailekh, having read and understood the organisation&#x27;s Code of Conduct and Internal Procedure 2083, commit to following its provisions, the organisation&#x27;s Statute and the prevailing law.</p><p>I commit not to do anything that harms the organisation&#x27;s objectives, dignity or reputation, and to protect the rights, dignity and privacy of its members, staff and service users.</p><div class="fields"><div><span>Name:</span><i></i></div><div><span>Position/role:</span><i></i></div><div><span>Signature:</span><i></i></div><div><span>Date:</span><i></i></div></div></section><section class="annex" id="s189"><h2><span class="num">Annex 2</span>Standard Format for a Complaint about a Violation of the Code of Conduct</h2><p>To the Chairperson
+Panchakoshi Disability Development Forum, Dailekh</p><p>Subject: Complaint about a violation of the Code of Conduct.</p><p>Dear Sir/Madam,
+Regarding .................................................................................................................... committed by .................................................... on (date) ................................, I request that the necessary investigation and action be taken under the organisation&#x27;s Code of Conduct and Internal Procedure.</p><div class="fields"><div><span>Complainant&#x27;s name:</span><i></i></div><div><span>Address:</span><i></i></div><div><span>Contact number:</span><i></i></div><div><span>Signature:</span><i></i></div><div><span>Date:</span><i></i></div></div><p>Attached evidence/documents:
+1. .................................................................................
+2. .................................................................................
+3. .................................................................................</p></section><section class="annex" id="s195"><h2><span class="num">Approval</span></h2><p>This &quot;Code of Conduct and Internal Procedure 2083 of Panchakoshi Disability Development Forum, Dailekh&quot; was discussed and approved by decision of the organisation&#x27;s meeting / General Assembly held on ................................................</p><div class="sign"><div><strong>Chairperson</strong><i>Name:</i><i>Signature:</i></div><div><strong>Secretary</strong><i>Name:</i><i>Signature:</i></div><div><strong>Treasurer</strong><i>Name:</i><i>Signature:</i></div></div><p>Seal of the organisation
+............................................................</p></section>
+    <p class="note"><strong>Translator's note:</strong> This is an English translation of the Nepali original, which is the authoritative version. 2083 BS is about 2026 AD.</p>
+    <div class="back">
+      <a href="../index.html#policies">&larr; Back to all policies</a>
+      <a class="to-top" href="#policy">Back to top &uarr;</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
