@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>सजिलो पढाइ: पञ्चकोशी अपाङ्गता विकास मञ्च</title>
+<meta name="description" content="सरल शब्द र चित्रमा पञ्चकोशी अपाङ्गता विकास मञ्च।">
+<link rel="icon" href="images/logo-small.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<style>
+:root { --bg: #f3f9fd; --surface: #fff; --ink: #0b2236; --muted: #415468; --line: #cfe3f1; --blue: #005a9e; --logo-blue: #0072b2; --sky: #eaf5fc; --red: #c8102e; --band: linear-gradient(90deg, #063a63 0%, #0072b2 100%); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Atkinson Hyperlegible", "Noto Sans Devanagari", "Segoe UI", system-ui, sans-serif; font-size: 1.3rem; line-height: 1.6; }
+html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Atkinson Hyperlegible", sans-serif; }
+a { color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 4px solid #ffc21a; outline-offset: 3px; border-radius: 6px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 48rem; margin: 0 auto; }
+.skip { position: absolute; left: 1rem; top: -5rem; background: var(--red); color: #fff; padding: 0.7rem 1rem; border-radius: 8px; font-weight: 700; z-index: 5; }
+.skip:focus { top: 0.6rem; }
+.top { background: var(--band); color: #fff; border-bottom: 6px solid var(--red); }
+.top-row { display: flex; align-items: center; gap: 0.8rem 1rem; flex-wrap: wrap; padding-block: 1rem; }
+.top-row img { width: 4rem; height: 4rem; border-radius: 50%; background: #fff; flex: none; }
+.top-row .org { margin-right: auto; font-weight: 700; font-size: 1.1rem; line-height: 1.3; }
+.pill { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.2rem; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1.05rem; }
+.pill.light { background: #fff; color: #063a63; } .pill.ghost { color: #fff; border: 2px solid rgba(255,255,255,0.75); }
+.title { padding-block: 0.6rem 2rem; }
+.title h1 { font-family: "Lexend", "Noto Sans Devanagari", sans-serif; font-size: clamp(2rem, 6vw, 2.8rem); margin: 0 0 0.4rem; line-height: 1.2; }
+.title p { margin: 0; color: #d6e6ff; }
+main { padding-block: 1.6rem 4rem; }
+.listen-all svg { width: 1.6rem; height: 1.6rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.status.ok { color: #1e8e4a !important; }
+.listen-all { display: inline-flex; align-items: center; gap: 0.6rem; font: inherit; font-weight: 700; min-height: 3.4rem; padding: 0 1.4rem; border-radius: 999px; border: 0; background: var(--red); color: #fff; cursor: pointer; margin-bottom: 1.4rem; }
+h2 { font-family: "Lexend", "Noto Sans Devanagari", sans-serif; font-size: 1.8rem; margin: 2.4rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 4px solid var(--line); }
+ol.er { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.er li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) auto; gap: 1.2rem; align-items: center; background: var(--surface); border: 2px solid var(--line); border-radius: 18px; padding: 1.1rem 1.2rem; }
+.er li.on { border-color: #ffc93c; background: #fff8e1; color: #0b2236; }
+.pic { width: 5.5rem; height: 5.5rem; border-radius: 50%; background: var(--sky); color: var(--logo-blue); display: grid; place-items: center; }
+.er li:nth-child(even) .pic { background: #fdecef; color: var(--red); }
+.pic svg { width: 3.2rem; height: 3.2rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.er p { margin: 0; font-size: 1.35rem; }
+.say { font: inherit; font-size: 1rem; font-weight: 700; min-width: 3.2rem; min-height: 3.2rem; border-radius: 999px; border: 2px solid var(--line); background: var(--sky); color: var(--blue); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; padding: 0 0.9rem; }
+.say svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.say:hover { border-color: var(--blue); }
+.end { margin-top: 2.6rem; display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: space-between; font-weight: 700; }
+@media (max-width: 34rem) { .er li { grid-template-columns: 4.2rem minmax(0, 1fr); } .pic { width: 4.2rem; height: 4.2rem; } .pic svg { width: 2.5rem; height: 2.5rem; } .say { grid-column: 2; justify-self: start; } .er p { font-size: 1.25rem; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#easy">मुख्य पाठमा जानुहोस्</a>
+<header class="top gutter">
+  <div class="wrap top-row">
+    <img src="images/logo-small.jpg" alt="मञ्चको लोगो" width="96" height="96">
+    <span class="org">पञ्चकोशी अपाङ्गता विकास मञ्च</span>
+    <a class="pill ghost" href="easy-read.html" lang="en">English</a>
+    <a class="pill light" href="index.html">मुख्य वेबसाइट</a>
+  </div>
+  <div class="wrap title">
+    <h1>सजिलो पढाइ</h1>
+    <p>सरल शब्द र चित्रमा हाम्रो संस्था।</p>
+  </div>
+</header>
+<main id="easy" class="gutter">
+  <div class="wrap">
+    <button class="listen-all" type="button" id="listen-all"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>पूरा पृष्ठ सुन्नुहोस्</span></button>
+    <h2>हामी को हौं</h2><ol class="er"><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M10 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></span><p>हामी पञ्चकोशी अपाङ्गता विकास मञ्च हौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी पञ्चकोशी अपाङ्गता विकास मञ्च हौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><p>हामी कर्णाली प्रदेशको दैलेख जिल्लामा काम गर्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी कर्णाली प्रदेशको दैलेख जिल्लामा काम गर्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></svg></span><p>हामीले वि.सं. २०६२ सालमा काम सुरु गर्यौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामीले वि.सं. २०६२ सालमा काम सुरु गर्यौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="9.6" cy="3.6" r="2" fill="currentColor" stroke="none"/><path d="M9.6 7.4v6.6h6.3l2.6 5.2M9.6 10.6h4.8M6.9 11.3a5.7 5.7 0 1 0 8.3 7.1"/></svg></span><p>हाम्रो संस्थाका सबै पदाधिकारी अपाङ्गता भएका व्यक्ति हुन्।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हाम्रो संस्थाका सबै पदाधिकारी अपाङ्गता भएका व्यक्ति हुन्।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3v18M6 21h12M4 7h16M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><p>हामी सबैको अधिकार बराबर हुन्छ भन्ने मान्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी सबैको अधिकार बराबर हुन्छ भन्ने मान्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li></ol><h2>हामी के काम गर्छौं</h2><ol class="er"><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg></span><p>हामी अपाङ्गता भएका व्यक्तिलाई काम र आम्दानी गर्न सहयोग गर्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी अपाङ्गता भएका व्यक्तिलाई काम र आम्दानी गर्न सहयोग गर्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M2 9l10-5 10 5-10 5zM6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span><p>हामी युवाहरूलाई नयाँ सीप सिक्न सहयोग गर्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी युवाहरूलाई नयाँ सीप सिक्न सहयोग गर्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><p>हामी सबैले प्रयोग गर्न सक्ने सफा पानी र शौचालयका लागि काम गर्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी सबैले प्रयोग गर्न सक्ने सफा पानी र शौचालयका लागि काम गर्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="9.6" cy="3.6" r="2" fill="currentColor" stroke="none"/><path d="M9.6 7.4v6.6h6.3l2.6 5.2M9.6 10.6h4.8M6.9 11.3a5.7 5.7 0 1 0 8.3 7.1"/></svg></span><p>हामी ह्वीलचेयर र अन्य सहायक सामग्री पाउन सहयोग गर्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी ह्वीलचेयर र अन्य सहायक सामग्री पाउन सहयोग गर्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></span><p>हामी अपाङ्गता भएका व्यक्तिको अधिकारबारे सरकारसँग कुरा गर्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी अपाङ्गता भएका व्यक्तिको अधिकारबारे सरकारसँग कुरा गर्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg></span><p>हामी मानिसहरूलाई अपाङ्गता अधिकारबारे सिकाउँछौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हामी मानिसहरूलाई अपाङ्गता अधिकारबारे सिकाउँछौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li></ol><h2>हामीलाई कसरी सम्पर्क गर्ने</h2><ol class="er"><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><p>फोन गर्नुहोस्: ९८६७०९७१९५ वा ९८५८०४२३११।</p><button class="say" type="button" aria-label="सुन्नुहोस्: फोन गर्नुहोस्: ९८६७०९७१९५ वा ९८५८०४२३११।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/><path d="M8 10h8M8 13h5"/></svg></span><p>फोनमा सुन्न वा बोल्न गाह्रो छ? ९८६७०९७१९५ मा ह्वाट्सएप वा एसएमएस पठाउनुहोस्।</p><button class="say" type="button" aria-label="सुन्नुहोस्: फोनमा सुन्न वा बोल्न गाह्रो छ? ९८६७०९७१९५ मा ह्वाट्सएप वा एसएमएस पठाउनुहोस्।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><p>इमेल गर्नुहोस्: pddfdailekh03@gmail.com</p><button class="say" type="button" aria-label="सुन्नुहोस्: इमेल गर्नुहोस्: pddfdailekh03@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span><p>हाम्रो कार्यालय: पुरानो बजार, नारायण नगरपालिका-१, दैलेख।</p><button class="say" type="button" aria-label="सुन्नुहोस्: हाम्रो कार्यालय: पुरानो बजार, नारायण नगरपालिका-१, दैलेख।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li></ol><h2>केही गलत भयो भने</h2><ol class="er"><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 9a6 6 0 0 1 12 0c0 3-2 4-3 5.5S14 18 12 19.5 8 20 8 18M9 9a3 3 0 0 1 6 0"/></svg></span><p>कसैले नराम्रो व्यवहार गरे हामीलाई भन्न सक्नुहुन्छ। हामी सुन्छौं।</p><button class="say" type="button" aria-label="सुन्नुहोस्: कसैले नराम्रो व्यवहार गरे हामीलाई भन्न सक्नुहुन्छ। हामी सुन्छौं।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li><li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><p>तपाईंले भनेको कुरा हामी गोप्य राख्छौं। भनेकै कारण कसैले तपाईंलाई दुःख दिन पाउँदैन।</p><button class="say" type="button" aria-label="सुन्नुहोस्: तपाईंले भनेको कुरा हामी गोप्य राख्छौं। भनेकै कारण कसैले तपाईंलाई दुःख दिन पाउँदैन।"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4h4l5 4V6L7 10zM16 9a4 4 0 0 1 0 6"/></svg><span>सुन्नुहोस्</span></button></li></ol>
+    <div class="end">
+      <a href="index.html">&larr; मुख्य वेबसाइटमा फर्कनुहोस्</a>
+      <a href="accessibility-ne.html">यो वेबसाइटमा समस्या भए भन्नुहोस्</a>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  var LANG = 'ne';
+  var synth = window.speechSynthesis;
+  if (!synth || !window.SpeechSynthesisUtterance) { document.querySelectorAll('.say, #listen-all').forEach(function (b) { b.hidden = true; }); return; }
+  function voice() {
+    var prefs = LANG === 'ne' ? ['ne-NP', 'ne', 'hi-IN', 'hi'] : ['en-US', 'en-GB', 'en-IN', 'en'], best = null, score = -1;
+    synth.getVoices().forEach(function (v) {
+      var i = prefs.findIndex(function (p) { return v.lang === p || v.lang.indexOf(p) === 0; }); if (i < 0) return;
+      var s = (prefs.length - i) * 10 + (/natural|neural|online|google/i.test(v.name) ? 5 : 0);
+      if (s > score) { score = s; best = v; }
+    });
+    return best;
+  }
+  var FIX = LANG === 'ne' ? [[/वि\.सं\./g, 'विक्रम संवत्'], [/([०-९]{10})/g, function (m) { return m.split('').join(' '); }]]
+                          : [[/\bPDDF\b/g, 'P.D.D.F.'], [/\bBS\b/g, 'Bikram Sambat'], [/\bDailekh\b/g, 'Dye-layk'], [/\bPanchakoshi\b/g, 'Punch-koh-shee'], [/\bPurano Bazar\b/g, 'Poo-rah-noh Buh-zaar'], [/\bKarnali\b/g, 'Kur-nah-lee'], [/\bNarayan\b/g, 'Nah-rah-yun'], [/\b(\d{10})\b/g, function (m) { return m.split('').join(' '); }], [/@/g, ' at '], [/\.com/g, ' dot com']];
+  function say(items, i) {
+    if (i >= items.length) { items.forEach(function (li) { li.classList.remove('on'); }); return; }
+    var li = items[i], text = li.querySelector('p').textContent;
+    FIX.forEach(function (f) { text = text.replace(f[0], f[1]); });
+    items.forEach(function (x) { x.classList.toggle('on', x === li); });
+    li.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    var u = new SpeechSynthesisUtterance(text), v = voice();
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = LANG === 'ne' ? 'ne-NP' : 'en-US';
+    u.rate = 0.88;
+    u.onend = function () { say(items, i + 1); };
+    synth.speak(u);
+  }
+  document.querySelectorAll('.say').forEach(function (b) {
+    b.addEventListener('click', function () { synth.cancel(); say([b.closest('li')], 0); });
+  });
+  document.getElementById('listen-all').addEventListener('click', function () { synth.cancel(); say(Array.prototype.slice.call(document.querySelectorAll('.er li')), 0); });
+  window.addEventListener('pagehide', function () { synth.cancel(); });
+})();
+</script>
+</body>
+</html>
