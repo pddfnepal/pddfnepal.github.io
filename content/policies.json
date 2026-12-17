@@ -33,13 +33,16 @@
     "read_ne": "/policies/personnel-administration-policy-ne.html"
   },
   {
-    "title": "Anti-Fraud and Anti-Corruption Policy",
-    "description": "Zero tolerance for fraud and corruption, and how concerns are reported and handled.",
-    "file": "",
-    "updated": "",
-    "title_ne": "जालसाजी तथा भ्रष्टाचार विरोधी नीति",
-    "description_ne": "जालसाजी र भ्रष्टाचारप्रति शून्य सहनशीलता, र उजुरी गर्ने तथा कारबाहीको प्रक्रिया।",
-    "updated_ne": ""
+    "title": "Institutional Safeguarding and Good Governance Policy",
+    "description": "Zero tolerance for violence, abuse, harassment and corruption: child protection, gender-based violence and sexual harassment, anti-corruption, how to make a complaint and how complaints are investigated.",
+    "file": "/uploads/policies/safeguarding-good-governance-policy-2083.pdf",
+    "updated": "2083",
+    "title_ne": "संस्थागत सुरक्षा तथा सुशासन नीति",
+    "description_ne": "हिंसा, दुर्व्यवहार, उत्पीडन र भ्रष्टाचारप्रति शून्य सहनशीलता: बाल संरक्षण, लैङ्गिक हिंसा तथा यौन उत्पीडन, भ्रष्टाचारविरुद्धको नीति, उजुरी गर्ने तरिका र छानबिन प्रक्रिया।",
+    "updated_ne": "२०८३",
+    "file_ne": "/uploads/policies/safeguarding-good-governance-policy-2083-ne.pdf",
+    "read": "/policies/safeguarding-good-governance-policy.html",
+    "read_ne": "/policies/safeguarding-good-governance-policy-ne.html"
   },
   {
     "title": "Code of Conduct and Internal Procedure",

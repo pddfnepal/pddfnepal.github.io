@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Institutional Safeguarding and Good Governance Policy 2083</title>
+<link rel="icon" href="../images/logo-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<style>
+/* Layout: a policy document page in the website's colours. Header band, contents list, then numbered chapters with readable tables. */
+:root {
+  --bg: #f3f9fd; --surface: #ffffff; --ink: #0b2236; --muted: #415468; --line: #cfe3f1;
+  --blue: #005a9e; --logo-blue: #0072b2; --sky: #eaf5fc; --red: #c8102e; --navy: #063a63;
+  --band: linear-gradient(90deg, #063a63 0%, #0072b2 100%);
+  --font-display: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.75; }
+a { color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid #ffc21a; outline-offset: 2px; border-radius: 4px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 50rem; margin: 0 auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--red); color: #fff; padding: 0.6rem 1rem; border-radius: 8px; font-weight: 700; z-index: 5; }
+.skip:focus { top: 0.6rem; }
+
+.top { background: var(--band); color: #fff; border-bottom: 5px solid var(--red); }
+.top-row { display: flex; align-items: center; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+.top-row img { width: 3.6rem; height: 3.6rem; border-radius: 50%; background: #fff; flex: none; }
+.top-row .org { display: grid; line-height: 1.3; margin-right: auto; min-width: 0; }
+.top-row .org strong { font-family: var(--font-display); font-size: 1.05rem; }
+.top-row .org span { font-size: 0.9rem; color: #d6e6ff; }
+.top-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.pill { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.pill.light { background: #fff; color: #063a63; }
+.pill.ghost { color: #fff; border: 2px solid rgba(255,255,255,0.7); }
+.pill svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.title { padding-block: 1.6rem 2.2rem; }
+.title p { margin: 0; color: #ffd6dc; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.title h1 { font-family: var(--font-display); font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.2; margin: 0.4rem 0 0.6rem; text-wrap: balance; }
+.title .meta { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.title .meta span { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 0.1rem 0.8rem; font-size: 0.92rem; }
+
+main { padding-block: 2rem 4rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.toc { margin-bottom: 2rem; }
+.toc h2 { font-family: var(--font-display); font-size: 1.2rem; margin: 0 0 0.6rem; }
+.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2rem; }
+.toc li { break-inside: avoid; padding: 0.15rem 0; }
+@media (max-width: 40rem) { .toc ol { columns: 1; } .card { padding: 1.2rem 1.1rem; } }
+
+section.chapter { margin-top: 2.6rem; }
+section.chapter > h2 { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.3; margin: 0 0 1rem; padding-bottom: 0.6rem; border-bottom: 3px solid var(--line); display: flex; gap: 0.7rem; align-items: baseline; }
+section.chapter > h2 .num { flex: none; background: var(--logo-blue); color: #fff; border-radius: 10px; font-size: 0.95rem; padding: 0.15rem 0.6rem; }
+h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 1.8rem 0 0.5rem; color: var(--blue); }
+h4 { font-family: var(--font-display); font-size: 1.02rem; margin: 1.3rem 0 0.4rem; }
+p { margin: 0.5rem 0; }
+ul.items { list-style: none; margin: 0.4rem 0; padding: 0; display: grid; gap: 0.45rem; }
+ul.items > li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); }
+ul.items > li > b { color: var(--blue); }
+ol.heads { margin: 0.4rem 0; padding-left: 1.8rem; display: grid; gap: 0.35rem; }
+.table-wrap { overflow-x: auto; margin: 0.8rem 0 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 22rem; }
+th, td { text-align: left; padding: 0.7rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { background: var(--sky); font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+tbody tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note { margin-top: 2.6rem; background: var(--sky); border-left: 5px solid var(--logo-blue); border-radius: 12px; padding: 1rem 1.2rem; color: var(--muted); }
+.back { margin-top: 2.4rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.to-top { font-weight: 700; }
+@media print {
+  .top-actions, .back, .skip { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; font-family: "Atkinson Hyperlegible", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  h1, h2, h3, h4, .top-row .org strong { font-family: "Lexend", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  .top { background: #063a63 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card, .table-wrap { border-color: #bbb; }
+  section.chapter { break-before: auto; }
+  h2, h3, h4 { break-after: avoid; }
+  tr, ul.items > li { break-inside: avoid; }
+  .toc ol { columns: 2; }
+}
+
+html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Atkinson Hyperlegible", sans-serif; line-height: 1.85; }
+html[lang="ne"] h1, html[lang="ne"] h2, html[lang="ne"] h3, html[lang="ne"] h4 { font-family: "Noto Sans Devanagari", "Lexend", sans-serif; }
+p.item { padding-left: 2.2rem; text-indent: -2.2rem; }
+p.lead { font-weight: 700; }
+.org { display: grid; justify-items: center; gap: 0.5rem; margin: 1.2rem 0 1.6rem; text-align: center; }
+.org .lvl { background: var(--surface); border: 2px solid var(--logo-blue); border-radius: 12px; padding: 0.55rem 1rem; font-weight: 700; max-width: 100%; }
+.org .lvl.top { background: var(--logo-blue); color: #fff; }
+.org .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.org .row .lvl { border-color: var(--line); font-weight: 600; }
+.org .arrow { color: var(--red); font-size: 1.2rem; line-height: 1; }
+.org .subs { text-align: left; background: var(--sky); border-radius: 12px; padding: 0.8rem 1.2rem; }
+.org .subs ol { margin: 0.3rem 0 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+@media (max-width: 40rem) { .org .subs ol { columns: 1; } }
+table td, table th { font-size: 0.95rem; }
+.salary table { min-width: 52rem; }
+.salary td.q { min-width: 18rem; }
+.salary td.n { white-space: nowrap; }
+.salary td:nth-child(2) { white-space: normal; min-width: 9rem; }
+.salary tr.group th { background: var(--sky); color: var(--blue); text-align: left; }
+@media print {
+  .salary table { min-width: 0; font-size: 8pt; table-layout: fixed; width: 100%; }
+  .salary td, .salary th { padding: 0.3rem 0.35rem; }
+  .salary th { font-size: 7.5pt; line-height: 1.3; overflow-wrap: normal; }
+  .salary td.q { min-width: 0; white-space: normal; }
+  .salary td.n { white-space: nowrap; }
+  .salary td:nth-child(2) { min-width: 0; white-space: normal; }
+  .salary th:nth-child(1) { width: 5%; } .salary th:nth-child(2) { width: 16%; } .salary th:nth-child(3) { width: 6%; } .salary th:nth-child(4) { width: 29%; }
+  .salary th:nth-child(5), .salary th:nth-child(6), .salary th:nth-child(7), .salary th:nth-child(8) { width: 11%; }
+  .salary tr.group th { width: auto; }
+}
+@media print { html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Lohit Devanagari", "FreeSans", sans-serif; } }
+
+ul.bul { margin: 0.4rem 0 0.6rem; padding-left: 1.4rem; display: grid; gap: 0.3rem; }
+.annex { margin-top: 2.6rem; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--red); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.annex h2 { font-size: 1.35rem; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: baseline; }
+.annex h2 .num { background: var(--red); color: #fff; border-radius: 10px; font-size: 0.9rem; padding: 0.15rem 0.6rem; }
+.annex p { white-space: pre-line; }
+.fields { display: grid; gap: 0.9rem; margin: 1.2rem 0; max-width: 34rem; }
+.fields div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.6rem; align-items: end; }
+.fields span { font-weight: 700; }
+.fields i { border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; }
+.sign { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin: 1.4rem 0; }
+.sign div { display: grid; gap: 0.7rem; }
+.sign strong { font-size: 1.05rem; }
+.sign i { display: block; border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; font-style: normal; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 40rem) { .sign { grid-template-columns: minmax(0, 1fr); } .fields div { grid-template-columns: minmax(0, 1fr); } .annex { padding: 1.2rem 1.1rem; } }
+@media print { .annex { break-before: page; } }
+
+ul.checks { list-style: none; margin: 0.3rem 0 0.8rem; padding-left: 1.4rem; display: grid; gap: 0.25rem; }
+ul.checks li::before { content: "\2610"; margin-right: 0.55rem; font-size: 1.15em; }
+.lines { margin: 0.3rem 0 1rem; display: grid; gap: 0.2rem; }
+.lines i { display: block; border-bottom: 1.5px dotted var(--muted); min-height: 1.9rem; }
+.fields div.wide { grid-template-columns: 17rem minmax(0, 1fr); }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.4rem 1.4rem; margin: 0; }
+.facts div { display: grid; }
+.facts dt { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
+.facts dd { margin: 0; font-weight: 700; }
+@media (max-width: 40rem) { .facts { grid-template-columns: minmax(0, 1fr); } .fields div.wide { grid-template-columns: minmax(0, 1fr); } }
+.annex p { white-space: normal; }
+html[lang="ne"] ol.heads, html[lang="ne"] .toc ol { list-style-type: devanagari; }
+@media print { section.chapter > h2, .annex h2, h3 { line-height: 1.7; padding-top: 0.3rem; break-inside: avoid; } .lines i { min-height: 1.6rem; } ul.checks { display: block; columns: 2; } ul.checks li { break-inside: avoid; } .annex { padding: 1rem 1.3rem; } .fields { gap: 0.55rem; margin: 0.7rem 0; } .annex h2 { margin-bottom: 0.5rem; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#policy">Skip to the policy text</a>
+<header class="top gutter">
+  <div class="wrap top-row">
+    <img src="../images/logo-small.jpg" alt="" width="96" height="96">
+    <span class="org"><strong>Panchakoshi Disability Development Forum</strong><span>Dailekh, Karnali Province, Nepal</span></span>
+    <nav class="top-actions" aria-label="Page actions">
+      <a class="pill ghost" href="../index.html#policies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>All policies</a>
+      <a class="pill ghost" href="safeguarding-good-governance-policy-ne.html" lang="ne">नेपाली</a>
+      <a class="pill light" href="../uploads/policies/safeguarding-good-governance-policy-2083.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download PDF</a>
+    </nav>
+  </div>
+  <div class="wrap title">
+    <p>Policy document</p>
+    <h1>Institutional Safeguarding and Good Governance Policy 2083</h1>
+    <div class="meta"><span>Panchakoshi Disability Development Forum, Dailekh</span><span>8 parts, 3 annexes</span><span>English translation</span></div>
+  </div>
+</header>
+<main id="policy" class="gutter">
+  <div class="wrap">
+    <section class="card" style="margin-bottom:1.4rem"><dl class="facts"><div><dt>Approved by</dt><dd>Board, Panchakoshi Disability Development Forum</dd></div><div><dt>Date approved</dt><dd>................................</dd></div><div><dt>Comes into force</dt><dd>1 Kartik 2083 BS (18 October 2026)</dd></div><div><dt>Version</dt><dd>1.0</dd></div></dl></section>
+    <nav class="card toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">Contents</h2>
+      <ol><li><a href="#p1">Part 1: Zero Tolerance Policy</a></li><li><a href="#p2">Part 2: Child Protection Policy</a></li><li><a href="#p3">Part 3: Policy against Gender-Based Violence and Sexual Harassment</a></li><li><a href="#p4">Part 4: Anti-Corruption Policy</a></li><li><a href="#p5">Part 5: Grievance Hearing and Complaint Management Procedure</a></li><li><a href="#p6">Part 6: Implementation and Responsibilities</a></li><li><a href="#p7">Part 7: Code of Conduct for Staff and Volunteers</a></li><li><a href="#p8">Part 8: Approval and Implementation</a></li><li><a href="#p9">Annex 1: Confidential Complaint Form</a></li><li><a href="#p10">Annex 2: Staff / Volunteer Commitment Letter</a></li><li><a href="#p11">Annex 3: Contacts and Complaint Mechanism</a></li></ol>
+    </nav>
+<section class="chapter" id="p1"><h2><span class="num">Part 1</span>Zero Tolerance Policy</h2>
+<h3>1. Background</h3>
+<p>Panchakoshi Disability Development Forum is a non-governmental organisation working to promote the rights, dignity, equality, inclusion, social justice and self-reliance of persons with disabilities.</p>
+<p>In its programmes, offices, workplaces and services, the organisation will give the highest priority to the safety, respect, dignity and rights of every person.</p>
+<p>The organisation has zero tolerance for violence, exploitation, abuse, discrimination, sexual harassment, violence against children, corruption, financial irregularity, abuse of power and retaliation.</p>
+<h3>2. Objectives</h3>
+<p>The objectives of this policy are to:</p>
+<ul class="bul">
+<li>create a safe and respectful working environment;</li>
+<li>protect persons with disabilities, children, women and people at risk;</li>
+<li>prevent violence, exploitation, abuse and harassment;</li>
+<li>control corruption and financial irregularity;</li>
+<li>ensure that grievances and complaints are heard fairly and confidentially;</li>
+<li>take action under the organisation's rules and the law in force when someone is found responsible.</li>
+</ul>
+<h3>3. Who this policy applies to</h3>
+<p>This policy applies to all of the organisation's:</p>
+<ul class="bul">
+<li>board members and office bearers;</li>
+<li>staff;</li>
+<li>project staff;</li>
+<li>volunteers;</li>
+<li>trainers and consultants;</li>
+<li>interns;</li>
+<li>service providers;</li>
+<li>partner organisations;</li>
+<li>programme participants and beneficiaries.</li>
+</ul>
+<h3>4. Prohibited conduct</h3>
+<p>The following are completely prohibited in the organisation:</p>
+<ul class="bul">
+<li>physical, mental or emotional violence;</li>
+<li>sexual abuse and sexual harassment;</li>
+<li>violence, exploitation or abuse of children;</li>
+<li>discrimination on the basis of disability;</li>
+<li>discrimination on the basis of caste, gender, religion, language, age or any other ground;</li>
+<li>bribery and corruption;</li>
+<li>misuse of the organisation's property or budget;</li>
+<li>abuse of position or power;</li>
+<li>threats and retaliation;</li>
+<li>putting pressure on a person who makes a complaint;</li>
+<li>making false documents or bills;</li>
+<li>making sensitive information public without authorisation.</li>
+</ul>
+</section>
+<section class="chapter" id="p2"><h2><span class="num">Part 2</span>Child Protection Policy</h2>
+<h3>1. Introduction</h3>
+<p>Panchakoshi Disability Development Forum will ensure the safety, respect, dignity and rights of every child taking part in its programmes and activities.</p>
+<p>The organisation has zero tolerance for any kind of violence, exploitation, abuse or sexual abuse of children.</p>
+<h3>2. Objectives</h3>
+<p>The objectives of this policy are to:</p>
+<ol class="heads">
+<li>provide a safe environment for children;</li>
+<li>prevent child abuse and exploitation;</li>
+<li>protect children who are at risk;</li>
+<li>respond immediately to any child protection incident;</li>
+<li>maintain children's privacy and dignity.</li>
+</ol>
+<h3>3. Conduct towards children that is prohibited</h3>
+<p>No staff member or person connected with the organisation may:</p>
+<ul class="bul">
+<li>beat a child or use physical punishment;</li>
+<li>insult, scold or threaten a child;</li>
+<li>engage in sexual behaviour or contact with a child;</li>
+<li>exploit a child;</li>
+<li>use a child for personal gain;</li>
+<li>show a child inappropriate or obscene material;</li>
+<li>form an inappropriate personal relationship with a child;</li>
+<li>take a child somewhere alone in a risky way without the knowledge of a parent or responsible person.</li>
+</ul>
+<h3>4. Conduct when working with children</h3>
+<p>Staff and volunteers will:</p>
+<ul class="bul">
+<li>treat children with respect;</li>
+<li>meet children in open and visible places wherever possible;</li>
+<li>keep children's personal information safe;</li>
+<li>not have more personal contact than is needed;</li>
+<li>follow the organisation's approved procedure when using photos or videos;</li>
+<li>take children's complaints and warning signs seriously.</li>
+</ul>
+<h3>5. Reporting incidents</h3>
+<p>If violence or abuse of a child is suspected, the staff member concerned must inform the organisation's designated child protection focal person immediately.</p>
+<p>In serious cases, the organisation will coordinate as needed with the relevant government or security authority under the law in force.</p>
+</section>
+<section class="chapter" id="p3"><h2><span class="num">Part 3</span>Policy against Gender-Based Violence and Sexual Harassment</h2>
+<h3>1. Objective</h3>
+<p>This policy aims to ensure a safe, respectful and non-discriminatory environment in the organisation for women, men and people of every gender identity.</p>
+<h3>2. Sexual harassment is prohibited</h3>
+<p>The following are prohibited:</p>
+<ul class="bul">
+<li>unwanted sexual comments or proposals;</li>
+<li>obscene words or gestures;</li>
+<li>unnecessary physical contact;</li>
+<li>sending sexual messages or material;</li>
+<li>abusing one's position to demand sexual favours;</li>
+<li>pressuring or threatening someone into a sexual relationship;</li>
+<li>creating a sexualised environment at the workplace or a programme venue.</li>
+</ul>
+<h3>3. Gender-based violence</h3>
+<p>No one may, on the basis of gender, commit:</p>
+<ul class="bul">
+<li>physical violence;</li>
+<li>mental violence;</li>
+<li>economic violence;</li>
+<li>social exclusion;</li>
+<li>threats;</li>
+<li>control or coercion.</li>
+</ul>
+<h3>4. Complaints</h3>
+<p>A complaint about sexual harassment or gender-based violence can be made confidentially to the organisation's designated grievance officer or focal person.</p>
+<h3>5. Retaliation is prohibited</h3>
+<p>Doing any of the following to a staff member, beneficiary or other person because they made a complaint will be treated as a separate, serious violation:</p>
+<ul class="bul">
+<li>threatening them;</li>
+<li>dismissing them from their job;</li>
+<li>stopping their services;</li>
+<li>humiliating them socially;</li>
+<li>putting pressure on them.</li>
+</ul>
+<h3>6. Investigation</h3>
+<p>When a complaint is received, the organisation will investigate as needed in a fair, confidential and survivor-centred way.</p>
+<p>Anyone with a conflict of interest in the complaint will stay out of the investigation.</p>
+</section>
+<section class="chapter" id="p4"><h2><span class="num">Part 4</span>Anti-Corruption Policy</h2>
+<h3>1. Our commitment</h3>
+<p>Panchakoshi Disability Development Forum accepts transparency, accountability, honesty and good governance as the organisation's core values.</p>
+<p>The organisation has zero tolerance for any kind of corruption or financial irregularity.</p>
+<h3>2. Prohibited corrupt acts</h3>
+<p>The following are prohibited:</p>
+<ul class="bul">
+<li>taking or giving a bribe;</li>
+<li>taking a commission or any improper benefit;</li>
+<li>using the organisation's money for personal purposes;</li>
+<li>submitting false bills or documents;</li>
+<li>breaking the rules of the procurement process;</li>
+<li>misappropriating the organisation's property;</li>
+<li>using forged signatures or documents;</li>
+<li>hiding financial details or giving false ones;</li>
+<li>abusing one's position for personal or family gain.</li>
+</ul>
+<h3>3. Procurement and financial transparency</h3>
+<p>In procurement and financial transactions the organisation will maintain:</p>
+<ul class="bul">
+<li>an approved budget;</li>
+<li>the required documents;</li>
+<li>a transparent process;</li>
+<li>fair competition;</li>
+<li>bills and evidence;</li>
+<li>accounting records.</li>
+</ul>
+<h3>4. Conflict of interest</h3>
+<p>If a staff member or office bearer has a personal, family or financial interest linked to a decision of the organisation, they must disclose it and step out of the decision as needed.</p>
+<h3>5. Reporting corruption</h3>
+<p>Anyone who learns of corruption or financial irregularity can report it to the organisation safely and confidentially.</p>
+<p>No one may retaliate against a person because they made a report.</p>
+</section>
+<section class="chapter" id="p5"><h2><span class="num">Part 5</span>Grievance Hearing and Complaint Management Procedure</h2>
+<h3>1. Objective</h3>
+<p>This procedure sets out how grievances, complaints, violence, abuse, corruption, sexual harassment and other breaches of policy connected with the organisation are handled in an orderly, confidential, fair and timely way.</p>
+<h3>2. Who can make a complaint</h3>
+<p>The organisation's staff, office bearers, beneficiaries, service users, parents and guardians, partners, volunteers and other stakeholders can make a complaint.</p>
+<h3>3. Ways to make a complaint</h3>
+<p>A complaint can be made by:</p>
+<ul class="bul">
+<li>a written application;</li>
+<li>telling someone verbally;</li>
+<li>the complaint box;</li>
+<li>phone;</li>
+<li>email;</li>
+<li>the designated focal person;</li>
+<li>any other safe channel the organisation designates.</li>
+</ul>
+<h3>4. Registering a complaint</h3>
+<p>Each complaint received will be registered, as far as possible, with these details:</p>
+<ul class="bul">
+<li>the date the complaint was received;</li>
+<li>the nature of the complaint;</li>
+<li>where and when the incident happened;</li>
+<li>details of the people involved;</li>
+<li>any evidence available;</li>
+<li>any safety measures or support needed immediately.</li>
+</ul>
+<h3>5. Initial assessment</h3>
+<p>After a complaint is received, the designated officer will:</p>
+<ol class="heads">
+<li>identify the nature of the incident;</li>
+<li>assess any immediate risk;</li>
+<li>arrange protection for the survivor if needed;</li>
+<li>start an investigation if one is needed.</li>
+</ol>
+<h3>6. Investigation committee</h3>
+<p>For serious complaints, the organisation may form an impartial investigation committee as needed.</p>
+<p>No one with a direct interest in the incident will be on the committee.</p>
+<h3>7. Principles of investigation</h3>
+<p>Investigations will follow these principles:</p>
+<ul class="bul">
+<li>impartiality;</li>
+<li>confidentiality;</li>
+<li>respect for the survivor;</li>
+<li>the right of the accused person to be heard;</li>
+<li>decisions based on evidence;</li>
+<li>protection from retaliation.</li>
+</ul>
+<h3>8. Decision</h3>
+<p>If the investigation confirms a violation, the organisation will take appropriate disciplinary action according to its nature and seriousness.</p>
+<p>Serious incidents, or incidents involving the law, will be reported to the relevant authority under the law in force.</p>
+<h3>9. Confidentiality</h3>
+<p>Sensitive details about the complainant, the survivor, the accused person and the investigation will not be disclosed to anyone who is not authorised.</p>
+<h3>10. False complaints</h3>
+<p>Knowingly making a false complaint to harm someone is a disciplinary matter.</p>
+<p>However, a complaint is not treated as false just because it could not be proved.</p>
+<h3>11. Record keeping</h3>
+<p>The organisation will keep records of complaints and investigations safe and confidential.</p>
+<p>Steps will be taken to stop unauthorised people from accessing these records.</p>
+</section>
+<section class="chapter" id="p6"><h2><span class="num">Part 6</span>Implementation and Responsibilities</h2>
+<h3>1. Board</h3>
+<p>The board is responsible for:</p>
+<ul class="bul">
+<li>approving the policy;</li>
+<li>monitoring its implementation;</li>
+<li>providing the resources needed;</li>
+<li>making the necessary organisational decisions on serious complaints.</li>
+</ul>
+<h3>2. Executive leadership</h3>
+<p>The Executive Director or Chief Executive will:</p>
+<ul class="bul">
+<li>implement the policy;</li>
+<li>give staff an orientation on it;</li>
+<li>make the grievance system work effectively;</li>
+<li>monitor risks;</li>
+<li>take corrective action where needed.</li>
+</ul>
+<h3>3. Focal persons</h3>
+<p>The organisation will appoint focal persons as needed from among the following:</p>
+<ul class="bul">
+<li>child protection focal person;</li>
+<li>gender-based violence and sexual harassment focal person;</li>
+<li>grievance and complaints focal person.</li>
+</ul>
+<p>Even if one person holds more than one of these roles, they may not investigate an incident in which they have a conflict of interest.</p>
+</section>
+<section class="chapter" id="p7"><h2><span class="num">Part 7</span>Code of Conduct for Staff and Volunteers</h2>
+<p>Every staff member and volunteer will:</p>
+<ol class="heads">
+<li>follow the organisation's policies and code of conduct;</li>
+<li>treat everyone with respect;</li>
+<li>not discriminate;</li>
+<li>protect children and people at risk;</li>
+<li>protect the organisation's property and resources;</li>
+<li>report any corruption or irregularity they see;</li>
+<li>keep confidential information safe;</li>
+<li>not retaliate against anyone who makes a complaint;</li>
+<li>not abuse their position or authority;</li>
+<li>not put personal interest above the interest of the organisation.</li>
+</ol>
+</section>
+<section class="chapter" id="p8"><h2><span class="num">Part 8</span>Approval and Implementation</h2>
+<p>This Institutional Safeguarding and Good Governance Policy comes into force from the date it is approved by the board of Panchakoshi Disability Development Forum.</p>
+<p>All office bearers, staff, volunteers and relevant stakeholders of the organisation must follow this policy.</p>
+<p>Approved by: Panchakoshi Disability Development Forum, Board</p>
+<div class="fields">
+<div><span>Chairperson:</span><i></i></div>
+<div><span>Signature:</span><i></i></div>
+<div><span>Date:</span><i></i></div>
+<div><span>Organisation's seal:</span><i></i></div>
+</div>
+</section>
+<section class="annex" id="p9"><h2><span class="num">Annex 1</span>Confidential Complaint Form</h2>
+<div class="fields">
+<div class="wide"><span>1. Name of complainant:</span><i></i></div>
+<div class="wide"><span>2. Contact address / phone:</span><i></i></div>
+</div>
+<p>3. Type of complaint:</p>
+<ul class="checks">
+<li>Child protection</li>
+<li>Gender-based violence</li>
+<li>Sexual harassment</li>
+<li>Corruption / financial irregularity</li>
+<li>Discrimination</li>
+<li>Violence / abuse</li>
+<li>Other</li>
+</ul>
+<div class="fields">
+<div><span>4. Date of incident:</span><i></i></div>
+<div><span>5. Place of incident:</span><i></i></div>
+</div>
+<p>6. Description of the incident:</p>
+<div class="lines" aria-hidden="true"><i></i><i></i><i></i></div>
+<p>7. Details of the person(s) involved:</p>
+<div class="lines" aria-hidden="true"><i></i><i></i></div>
+<p>8. Evidence / witnesses available:</p>
+<div class="lines" aria-hidden="true"><i></i><i></i></div>
+<p>9. Is immediate safety or support needed?</p>
+<ul class="checks">
+<li>Yes</li>
+<li>No</li>
+</ul>
+<div class="fields">
+<div class="wide"><span>10. Complainant's signature:</span><i></i></div>
+<div><span>Date:</span><i></i></div>
+</div>
+</section>
+<section class="annex" id="p10"><h2><span class="num">Annex 2</span>Staff / Volunteer Commitment Letter</h2>
+<p>I, ............................................................, confirm that I have read and understood Panchakoshi Disability Development Forum's Institutional Safeguarding and Good Governance Policy, Zero Tolerance Policy, Child Protection Policy, Policy against Gender-Based Violence and Sexual Harassment, Anti-Corruption Policy and Grievance Hearing Procedure, and I commit to following them.</p>
+<p>I will not commit any kind of violence, exploitation, abuse, discrimination, sexual harassment, child abuse, corruption or abuse of position, and if I learn of any such incident I will report it through the organisation's set procedure.</p>
+<div class="fields">
+<div><span>Name:</span><i></i></div>
+<div><span>Position:</span><i></i></div>
+<div><span>Signature:</span><i></i></div>
+<div><span>Date:</span><i></i></div>
+</div>
+</section>
+<section class="annex" id="p11"><h2><span class="num">Annex 3</span>Contacts and Complaint Mechanism</h2>
+<div class="fields">
+<div class="wide"><span>Grievance / complaints focal person:</span><i></i></div>
+<div><span>Contact number:</span><i></i></div>
+<div><span>Email:</span><i></i></div>
+<div class="wide"><span>Child protection focal person:</span><i></i></div>
+<div><span>Contact number:</span><i></i></div>
+<div class="wide"><span>Gender-based violence and sexual harassment focal person:</span><i></i></div>
+<div><span>Contact number:</span><i></i></div>
+<div class="wide"><span>Location of the complaint box:</span><i></i></div>
+</div>
+<p>In an emergency: the organisation will coordinate as needed with the relevant government or security authority under the law in force.</p>
+</section>
+    <div class="back">
+      <a href="../index.html#policies">&larr; Back to all policies</a>
+      <a class="to-top" href="#policy">Back to top &uarr;</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

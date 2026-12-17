@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>संस्थागत सुरक्षा तथा सुशासन नीति, २०८३</title>
+<link rel="icon" href="../images/logo-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<style>
+/* Layout: a policy document page in the website's colours. Header band, contents list, then numbered chapters with readable tables. */
+:root {
+  --bg: #f3f9fd; --surface: #ffffff; --ink: #0b2236; --muted: #415468; --line: #cfe3f1;
+  --blue: #005a9e; --logo-blue: #0072b2; --sky: #eaf5fc; --red: #c8102e; --navy: #063a63;
+  --band: linear-gradient(90deg, #063a63 0%, #0072b2 100%);
+  --font-display: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #07182a; --surface: #0d2238; --ink: #edf6fc; --muted: #a6bfd2; --line: #1d3a55; --blue: #7cc3f0; --logo-blue: #4fb0e8; --sky: #0a2236; --red: #ff6b81; --navy: #04203a; --band: linear-gradient(90deg, #032642 0%, #00507f 100%); color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.75; }
+a { color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid #ffc21a; outline-offset: 2px; border-radius: 4px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 50rem; margin: 0 auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--red); color: #fff; padding: 0.6rem 1rem; border-radius: 8px; font-weight: 700; z-index: 5; }
+.skip:focus { top: 0.6rem; }
+
+.top { background: var(--band); color: #fff; border-bottom: 5px solid var(--red); }
+.top-row { display: flex; align-items: center; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+.top-row img { width: 3.6rem; height: 3.6rem; border-radius: 50%; background: #fff; flex: none; }
+.top-row .org { display: grid; line-height: 1.3; margin-right: auto; min-width: 0; }
+.top-row .org strong { font-family: var(--font-display); font-size: 1.05rem; }
+.top-row .org span { font-size: 0.9rem; color: #d6e6ff; }
+.top-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.pill { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.pill.light { background: #fff; color: #063a63; }
+.pill.ghost { color: #fff; border: 2px solid rgba(255,255,255,0.7); }
+.pill svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.title { padding-block: 1.6rem 2.2rem; }
+.title p { margin: 0; color: #ffd6dc; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.title h1 { font-family: var(--font-display); font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.2; margin: 0.4rem 0 0.6rem; text-wrap: balance; }
+.title .meta { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.title .meta span { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 0.1rem 0.8rem; font-size: 0.92rem; }
+
+main { padding-block: 2rem 4rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.toc { margin-bottom: 2rem; }
+.toc h2 { font-family: var(--font-display); font-size: 1.2rem; margin: 0 0 0.6rem; }
+.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2rem; }
+.toc li { break-inside: avoid; padding: 0.15rem 0; }
+@media (max-width: 40rem) { .toc ol { columns: 1; } .card { padding: 1.2rem 1.1rem; } }
+
+section.chapter { margin-top: 2.6rem; }
+section.chapter > h2 { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.3; margin: 0 0 1rem; padding-bottom: 0.6rem; border-bottom: 3px solid var(--line); display: flex; gap: 0.7rem; align-items: baseline; }
+section.chapter > h2 .num { flex: none; background: var(--logo-blue); color: #fff; border-radius: 10px; font-size: 0.95rem; padding: 0.15rem 0.6rem; }
+h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 1.8rem 0 0.5rem; color: var(--blue); }
+h4 { font-family: var(--font-display); font-size: 1.02rem; margin: 1.3rem 0 0.4rem; }
+p { margin: 0.5rem 0; }
+ul.items { list-style: none; margin: 0.4rem 0; padding: 0; display: grid; gap: 0.45rem; }
+ul.items > li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); }
+ul.items > li > b { color: var(--blue); }
+ol.heads { margin: 0.4rem 0; padding-left: 1.8rem; display: grid; gap: 0.35rem; }
+.table-wrap { overflow-x: auto; margin: 0.8rem 0 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 22rem; }
+th, td { text-align: left; padding: 0.7rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { background: var(--sky); font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+tbody tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note { margin-top: 2.6rem; background: var(--sky); border-left: 5px solid var(--logo-blue); border-radius: 12px; padding: 1rem 1.2rem; color: var(--muted); }
+.back { margin-top: 2.4rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.to-top { font-weight: 700; }
+@media print {
+  .top-actions, .back, .skip { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; font-family: "Atkinson Hyperlegible", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  h1, h2, h3, h4, .top-row .org strong { font-family: "Lexend", "Carlito", "Liberation Sans", Arial, sans-serif; }
+  .top { background: #063a63 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card, .table-wrap { border-color: #bbb; }
+  section.chapter { break-before: auto; }
+  h2, h3, h4 { break-after: avoid; }
+  tr, ul.items > li { break-inside: avoid; }
+  .toc ol { columns: 2; }
+}
+
+html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Atkinson Hyperlegible", sans-serif; line-height: 1.85; }
+html[lang="ne"] h1, html[lang="ne"] h2, html[lang="ne"] h3, html[lang="ne"] h4 { font-family: "Noto Sans Devanagari", "Lexend", sans-serif; }
+p.item { padding-left: 2.2rem; text-indent: -2.2rem; }
+p.lead { font-weight: 700; }
+.org { display: grid; justify-items: center; gap: 0.5rem; margin: 1.2rem 0 1.6rem; text-align: center; }
+.org .lvl { background: var(--surface); border: 2px solid var(--logo-blue); border-radius: 12px; padding: 0.55rem 1rem; font-weight: 700; max-width: 100%; }
+.org .lvl.top { background: var(--logo-blue); color: #fff; }
+.org .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.org .row .lvl { border-color: var(--line); font-weight: 600; }
+.org .arrow { color: var(--red); font-size: 1.2rem; line-height: 1; }
+.org .subs { text-align: left; background: var(--sky); border-radius: 12px; padding: 0.8rem 1.2rem; }
+.org .subs ol { margin: 0.3rem 0 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+@media (max-width: 40rem) { .org .subs ol { columns: 1; } }
+table td, table th { font-size: 0.95rem; }
+.salary table { min-width: 52rem; }
+.salary td.q { min-width: 18rem; }
+.salary td.n { white-space: nowrap; }
+.salary td:nth-child(2) { white-space: normal; min-width: 9rem; }
+.salary tr.group th { background: var(--sky); color: var(--blue); text-align: left; }
+@media print {
+  .salary table { min-width: 0; font-size: 8pt; table-layout: fixed; width: 100%; }
+  .salary td, .salary th { padding: 0.3rem 0.35rem; }
+  .salary th { font-size: 7.5pt; line-height: 1.3; overflow-wrap: normal; }
+  .salary td.q { min-width: 0; white-space: normal; }
+  .salary td.n { white-space: nowrap; }
+  .salary td:nth-child(2) { min-width: 0; white-space: normal; }
+  .salary th:nth-child(1) { width: 5%; } .salary th:nth-child(2) { width: 16%; } .salary th:nth-child(3) { width: 6%; } .salary th:nth-child(4) { width: 29%; }
+  .salary th:nth-child(5), .salary th:nth-child(6), .salary th:nth-child(7), .salary th:nth-child(8) { width: 11%; }
+  .salary tr.group th { width: auto; }
+}
+@media print { html[lang="ne"] body { font-family: "Noto Sans Devanagari", "Lohit Devanagari", "FreeSans", sans-serif; } }
+
+ul.bul { margin: 0.4rem 0 0.6rem; padding-left: 1.4rem; display: grid; gap: 0.3rem; }
+.annex { margin-top: 2.6rem; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--red); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.annex h2 { font-size: 1.35rem; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: baseline; }
+.annex h2 .num { background: var(--red); color: #fff; border-radius: 10px; font-size: 0.9rem; padding: 0.15rem 0.6rem; }
+.annex p { white-space: pre-line; }
+.fields { display: grid; gap: 0.9rem; margin: 1.2rem 0; max-width: 34rem; }
+.fields div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.6rem; align-items: end; }
+.fields span { font-weight: 700; }
+.fields i { border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; }
+.sign { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin: 1.4rem 0; }
+.sign div { display: grid; gap: 0.7rem; }
+.sign strong { font-size: 1.05rem; }
+.sign i { display: block; border-bottom: 1.5px dotted var(--muted); min-height: 1.6rem; font-style: normal; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 40rem) { .sign { grid-template-columns: minmax(0, 1fr); } .fields div { grid-template-columns: minmax(0, 1fr); } .annex { padding: 1.2rem 1.1rem; } }
+@media print { .annex { break-before: page; } }
+
+ul.checks { list-style: none; margin: 0.3rem 0 0.8rem; padding-left: 1.4rem; display: grid; gap: 0.25rem; }
+ul.checks li::before { content: "\2610"; margin-right: 0.55rem; font-size: 1.15em; }
+.lines { margin: 0.3rem 0 1rem; display: grid; gap: 0.2rem; }
+.lines i { display: block; border-bottom: 1.5px dotted var(--muted); min-height: 1.9rem; }
+.fields div.wide { grid-template-columns: 17rem minmax(0, 1fr); }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.4rem 1.4rem; margin: 0; }
+.facts div { display: grid; }
+.facts dt { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
+.facts dd { margin: 0; font-weight: 700; }
+@media (max-width: 40rem) { .facts { grid-template-columns: minmax(0, 1fr); } .fields div.wide { grid-template-columns: minmax(0, 1fr); } }
+.annex p { white-space: normal; }
+html[lang="ne"] ol.heads, html[lang="ne"] .toc ol { list-style-type: devanagari; }
+@media print { section.chapter > h2, .annex h2, h3 { line-height: 1.7; padding-top: 0.3rem; break-inside: avoid; } .lines i { min-height: 1.6rem; } ul.checks { display: block; columns: 2; } ul.checks li { break-inside: avoid; } .annex { padding: 1rem 1.3rem; } .fields { gap: 0.55rem; margin: 0.7rem 0; } .annex h2 { margin-bottom: 0.5rem; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#policy">नीतिको पाठमा जानुहोस्</a>
+<header class="top gutter">
+  <div class="wrap top-row">
+    <img src="../images/logo-small.jpg" alt="" width="96" height="96">
+    <span class="org"><strong>पञ्चकोशी अपाङ्गता विकास मञ्च</strong><span>दैलेख, कर्णाली प्रदेश, नेपाल</span></span>
+    <nav class="top-actions" aria-label="पृष्ठका विकल्पहरू">
+      <a class="pill ghost" href="../index.html#policies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>सबै नीतिहरू</a>
+      <a class="pill ghost" href="safeguarding-good-governance-policy.html" lang="en">English</a>
+      <a class="pill light" href="../uploads/policies/safeguarding-good-governance-policy-2083-ne.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>PDF डाउनलोड</a>
+    </nav>
+  </div>
+  <div class="wrap title">
+    <p>नीति दस्तावेज</p>
+    <h1>संस्थागत सुरक्षा तथा सुशासन नीति, २०८३</h1>
+    <div class="meta"><span>पञ्चकोशी अपाङ्गता विकास मञ्च, दैलेख</span><span>८ भाग, ३ अनुसूची</span><span>मूल नेपाली प्रति</span></div>
+  </div>
+</header>
+<main id="policy" class="gutter">
+  <div class="wrap">
+    <section class="card" style="margin-bottom:1.4rem"><dl class="facts"><div><dt>स्वीकृत गर्ने निकाय</dt><dd>सञ्चालक समिति, पञ्चकोशी अपाङ्गता विकास मञ्च</dd></div><div><dt>स्वीकृत मिति</dt><dd>................................</dd></div><div><dt>लागू हुने मिति</dt><dd>२०८३ कार्तिक १ (१८ अक्टोबर २०२६)</dd></div><div><dt>संस्करण</dt><dd>१.०</dd></div></dl></section>
+    <nav class="card toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">विषयसूची</h2>
+      <ol><li><a href="#p1">भाग–१: शून्य सहनशीलता नीति</a></li><li><a href="#p2">भाग–२: बाल संरक्षण नीति</a></li><li><a href="#p3">भाग–३: लैङ्गिक हिंसा तथा यौन उत्पीडनविरुद्धको नीति</a></li><li><a href="#p4">भाग–४: भ्रष्टाचारविरुद्धको नीति</a></li><li><a href="#p5">भाग–५: गुनासो सुनुवाइ तथा उजुरी व्यवस्थापन कार्यविधि</a></li><li><a href="#p6">भाग–६: कार्यान्वयन तथा जिम्मेवारी</a></li><li><a href="#p7">भाग–७: कर्मचारी तथा स्वयंसेवक आचारसंहिता</a></li><li><a href="#p8">भाग–८: स्वीकृति तथा कार्यान्वयन</a></li><li><a href="#p9">अनुसूची–१: गोपनीय उजुरी फाराम</a></li><li><a href="#p10">अनुसूची–२: कर्मचारी/स्वयंसेवक प्रतिबद्धता पत्र</a></li><li><a href="#p11">अनुसूची–३: सम्पर्क तथा उजुरी संयन्त्र</a></li></ol>
+    </nav>
+<section class="chapter" id="p1"><h2><span class="num">भाग–१</span>शून्य सहनशीलता नीति</h2>
+<h3>१. पृष्ठभूमि</h3>
+<p>पञ्चकोशी अपाङ्गता विकास मञ्च अपाङ्गता भएका व्यक्तिहरूको अधिकार, सम्मान, समानता, समावेशिता, सामाजिक न्याय तथा आत्मनिर्भरता प्रवर्द्धनका लागि कार्यरत गैर-सरकारी संस्था हो।</p>
+<p>संस्थाले आफ्ना कार्यक्रम, कार्यालय, कार्यस्थल तथा सेवा प्रवाहका क्रममा सबै व्यक्तिको सुरक्षा, सम्मान, मर्यादा र अधिकारलाई उच्च प्राथमिकता दिनेछ।</p>
+<p>हिंसा, शोषण, दुर्व्यवहार, भेदभाव, यौन उत्पीडन, बालबालिकामाथि हुने हिंसा, भ्रष्टाचार, आर्थिक अनियमितता, शक्तिको दुरुपयोग तथा प्रतिशोधात्मक व्यवहारप्रति संस्थाको शून्य सहनशीलता रहनेछ।</p>
+<h3>२. उद्देश्य</h3>
+<p>यस नीतिको उद्देश्य:</p>
+<ul class="bul">
+<li>सुरक्षित तथा सम्मानजनक कार्य वातावरण निर्माण गर्नु;</li>
+<li>अपाङ्गता भएका व्यक्ति, बालबालिका, महिला तथा जोखिममा रहेका व्यक्तिको संरक्षण गर्नु;</li>
+<li>हिंसा, शोषण, दुर्व्यवहार तथा उत्पीडन रोक्नु;</li>
+<li>भ्रष्टाचार तथा आर्थिक अनियमितता नियन्त्रण गर्नु;</li>
+<li>गुनासो तथा उजुरीको निष्पक्ष र गोप्य सुनुवाइ सुनिश्चित गर्नु;</li>
+<li>दोषी प्रमाणित भएमा संस्थागत नियम तथा प्रचलित कानूनबमोजिम कारबाही गर्नु।</li>
+</ul>
+<h3>३. नीति लागू हुने व्यक्ति</h3>
+<p>यो नीति संस्थाका:</p>
+<ul class="bul">
+<li>सञ्चालक समिति तथा पदाधिकारी;</li>
+<li>कर्मचारी;</li>
+<li>परियोजना कर्मचारी;</li>
+<li>स्वयंसेवक;</li>
+<li>प्रशिक्षक तथा परामर्शदाता;</li>
+<li>इन्टर्न;</li>
+<li>सेवा प्रदायक;</li>
+<li>साझेदार संस्था;</li>
+<li>संस्थाका कार्यक्रमका सहभागी तथा लाभग्राही</li>
+</ul>
+<p>सबैमा लागू हुनेछ।</p>
+<h3>४. निषेधित कार्य</h3>
+<p>संस्थामा निम्न कार्य पूर्ण रूपमा निषेध हुनेछन्:</p>
+<ul class="bul">
+<li>शारीरिक, मानसिक वा भावनात्मक हिंसा;</li>
+<li>यौन दुर्व्यवहार तथा यौन उत्पीडन;</li>
+<li>बालबालिकामाथि हिंसा, शोषण वा दुर्व्यवहार;</li>
+<li>अपाङ्गताको आधारमा भेदभाव;</li>
+<li>जात, लिङ्ग, धर्म, भाषा, उमेर वा अन्य आधारमा भेदभाव;</li>
+<li>घुस तथा भ्रष्टाचार;</li>
+<li>संस्थाको सम्पत्ति वा बजेटको दुरुपयोग;</li>
+<li>पद वा शक्तिको दुरुपयोग;</li>
+<li>धम्की तथा प्रतिशोध;</li>
+<li>उजुरीकर्तालाई दबाब दिने;</li>
+<li>झूटा कागजात वा बिल बनाउने;</li>
+<li>संवेदनशील सूचना अनधिकृत रूपमा सार्वजनिक गर्ने।</li>
+</ul>
+</section>
+<section class="chapter" id="p2"><h2><span class="num">भाग–२</span>बाल संरक्षण नीति</h2>
+<h3>१. परिचय</h3>
+<p>पञ्चकोशी अपाङ्गता विकास मञ्चले संस्थाका कार्यक्रम तथा गतिविधिमा सहभागी हुने सबै बालबालिकाको सुरक्षा, सम्मान, मर्यादा र अधिकार सुनिश्चित गर्नेछ।</p>
+<p>बालबालिकामाथि हुने कुनै पनि प्रकारको हिंसा, शोषण, दुर्व्यवहार वा यौन दुर्व्यवहारप्रति संस्था शून्य सहनशील रहनेछ।</p>
+<h3>२. उद्देश्य</h3>
+<p>यस नीतिको उद्देश्य:</p>
+<ol class="heads">
+<li>बालबालिकालाई सुरक्षित वातावरण प्रदान गर्नु।</li>
+<li>बाल दुर्व्यवहार तथा शोषण रोक्नु।</li>
+<li>जोखिममा रहेका बालबालिकाको संरक्षण गर्नु।</li>
+<li>बाल संरक्षणसम्बन्धी घटना भएमा तत्काल प्रतिक्रिया दिनु।</li>
+<li>बालबालिकाको गोपनीयता र मर्यादा कायम गर्नु।</li>
+</ol>
+<h3>३. बालबालिकामाथि निषेधित व्यवहार</h3>
+<p>कुनै कर्मचारी वा संस्थासँग सम्बन्धित व्यक्तिले:</p>
+<ul class="bul">
+<li>बालबालिकालाई कुटपिट वा शारीरिक सजाय दिन;</li>
+<li>अपमान, गाली वा धम्की दिन;</li>
+<li>यौनजन्य व्यवहार वा सम्पर्क गर्न;</li>
+<li>बालबालिकाको शोषण गर्न;</li>
+<li>बालबालिकालाई व्यक्तिगत लाभका लागि प्रयोग गर्न;</li>
+<li>अनुचित वा अश्लील सामग्री देखाउन;</li>
+<li>बालबालिकासँग अनुचित व्यक्तिगत सम्बन्ध कायम गर्न;</li>
+<li>अभिभावक वा जिम्मेवार व्यक्तिको जानकारीबिना जोखिमपूर्ण रूपमा बालबालिकालाई एकान्तमा लैजान</li>
+</ul>
+<p>पाउने छैन।</p>
+<h3>४. बालबालिकासँग काम गर्दा आचार</h3>
+<p>कर्मचारी तथा स्वयंसेवकले:</p>
+<ul class="bul">
+<li>बालबालिकासँग सम्मानजनक व्यवहार गर्ने;</li>
+<li>सम्भव भएसम्म खुला तथा देखिने स्थानमा भेटघाट गर्ने;</li>
+<li>बालबालिकाको व्यक्तिगत जानकारी सुरक्षित राख्ने;</li>
+<li>आवश्यकताभन्दा बढी व्यक्तिगत सम्पर्क नगर्ने;</li>
+<li>फोटो वा भिडियो प्रयोग गर्दा संस्थाको स्वीकृत प्रक्रिया पालना गर्ने;</li>
+<li>बालबालिकाको गुनासो तथा संकेतलाई गम्भीरतापूर्वक लिने।</li>
+</ul>
+<h3>५. घटना रिपोर्टिङ</h3>
+<p>बालबालिकामाथि हिंसा वा दुर्व्यवहार भएको आशंका भएमा सम्बन्धित कर्मचारीले तत्काल संस्थाको तोकिएको बाल संरक्षण फोकल पर्सनलाई जानकारी गराउनुपर्नेछ।</p>
+<p>गम्भीर घटना भएमा प्रचलित कानूनबमोजिम सम्बन्धित सरकारी निकाय वा सुरक्षा निकायसँग आवश्यक समन्वय गरिनेछ।</p>
+</section>
+<section class="chapter" id="p3"><h2><span class="num">भाग–३</span>लैङ्गिक हिंसा तथा यौन उत्पीडनविरुद्धको नीति</h2>
+<h3>१. उद्देश्य</h3>
+<p>यस नीतिको उद्देश्य संस्थामा महिला, पुरुष तथा सबै लैङ्गिक पहिचान भएका व्यक्तिका लागि सुरक्षित, सम्मानजनक र भेदभावरहित वातावरण सुनिश्चित गर्नु हो।</p>
+<h3>२. यौन उत्पीडनको निषेध</h3>
+<p>निम्न कार्य निषेध हुनेछन्:</p>
+<ul class="bul">
+<li>अनिच्छित यौन टिप्पणी वा प्रस्ताव;</li>
+<li>अश्लील शब्द वा इशारा;</li>
+<li>अनावश्यक शारीरिक सम्पर्क;</li>
+<li>यौनजन्य सन्देश वा सामग्री पठाउने;</li>
+<li>पदको दुरुपयोग गरी यौन लाभ माग्ने;</li>
+<li>यौन सम्बन्धका लागि दबाब वा धम्की दिने;</li>
+<li>कार्यस्थल वा कार्यक्रमस्थलमा यौनजन्य वातावरण सिर्जना गर्ने।</li>
+</ul>
+<h3>३. लैङ्गिक हिंसा</h3>
+<p>लैङ्गिक आधारमा:</p>
+<ul class="bul">
+<li>शारीरिक हिंसा;</li>
+<li>मानसिक हिंसा;</li>
+<li>आर्थिक हिंसा;</li>
+<li>सामाजिक बहिष्कार;</li>
+<li>धम्की;</li>
+<li>नियन्त्रण वा जबरजस्ती</li>
+</ul>
+<p>गर्न पाइने छैन।</p>
+<h3>४. उजुरी</h3>
+<p>यौन उत्पीडन वा लैङ्गिक हिंसासम्बन्धी उजुरी गोप्य रूपमा संस्थाको तोकिएको गुनासो सुनुवाइ अधिकारी वा फोकल पर्सनसमक्ष गर्न सकिनेछ।</p>
+<h3>५. प्रतिशोध निषेध</h3>
+<p>उजुरी गरेको कारण कुनै कर्मचारी, लाभग्राही वा अन्य व्यक्तिलाई:</p>
+<ul class="bul">
+<li>धम्की दिने;</li>
+<li>जागिरबाट हटाउने;</li>
+<li>सेवा रोक्ने;</li>
+<li>सामाजिक रूपमा अपमान गर्ने;</li>
+<li>दबाब दिने</li>
+</ul>
+<p>कार्यलाई छुट्टै गम्भीर उल्लङ्घन मानिनेछ।</p>
+<h3>६. अनुसन्धान</h3>
+<p>उजुरी प्राप्त भएपछि संस्थाले निष्पक्ष, गोप्य तथा पीडितमैत्री तरिकाबाट आवश्यक अनुसन्धान गर्नेछ।</p>
+<p>उजुरीको अनुसन्धानमा सम्बन्धित व्यक्तिको स्वार्थको द्वन्द्व भएमा त्यस्तो व्यक्ति अनुसन्धान प्रक्रियाबाट अलग रहनेछ।</p>
+</section>
+<section class="chapter" id="p4"><h2><span class="num">भाग–४</span>भ्रष्टाचारविरुद्धको नीति</h2>
+<h3>१. संस्थाको प्रतिबद्धता</h3>
+<p>पञ्चकोशी अपाङ्गता विकास मञ्चले पारदर्शिता, जवाफदेहिता, इमानदारी तथा सुशासनलाई संस्थाको मूल मूल्यका रूपमा स्वीकार गर्दछ।</p>
+<p>संस्थामा कुनै पनि प्रकारको भ्रष्टाचार वा आर्थिक अनियमितताप्रति शून्य सहनशीलता हुनेछ।</p>
+<h3>२. भ्रष्टाचारका निषेधित कार्य</h3>
+<p>निम्न कार्य निषेध हुनेछन्:</p>
+<ul class="bul">
+<li>घुस लिनु वा दिनु;</li>
+<li>कमिसन वा अनुचित लाभ लिनु;</li>
+<li>संस्थाको रकम व्यक्तिगत प्रयोजनमा प्रयोग गर्नु;</li>
+<li>झूटा बिल तथा कागजात पेश गर्नु;</li>
+<li>खरिद प्रक्रियामा अनियमितता गर्नु;</li>
+<li>संस्थाको सम्पत्ति हिनामिना गर्नु;</li>
+<li>नक्कली हस्ताक्षर वा कागजात प्रयोग गर्नु;</li>
+<li>आर्थिक विवरण लुकाउनु वा गलत विवरण पेश गर्नु;</li>
+<li>पदको दुरुपयोग गरी व्यक्तिगत वा पारिवारिक लाभ लिनु।</li>
+</ul>
+<h3>३. खरिद तथा आर्थिक पारदर्शिता</h3>
+<p>संस्थाले खरिद तथा आर्थिक कारोबारमा:</p>
+<ul class="bul">
+<li>स्वीकृत बजेट;</li>
+<li>आवश्यक कागजात;</li>
+<li>पारदर्शी प्रक्रिया;</li>
+<li>उचित प्रतिस्पर्धा;</li>
+<li>बिल तथा प्रमाण;</li>
+<li>लेखा अभिलेख</li>
+</ul>
+<p>कायम गर्नेछ।</p>
+<h3>४. हितको द्वन्द्व</h3>
+<p>कुनै कर्मचारी वा पदाधिकारीको व्यक्तिगत, पारिवारिक वा आर्थिक स्वार्थ संस्थाको निर्णयसँग जोडिएको भएमा सम्बन्धित व्यक्तिले त्यसबारे जानकारी गराई निर्णय प्रक्रियाबाट आवश्यकताअनुसार अलग हुनुपर्नेछ।</p>
+<h3>५. भ्रष्टाचारको उजुरी</h3>
+<p>भ्रष्टाचार वा आर्थिक अनियमितताको जानकारी पाउने व्यक्तिले सुरक्षित र गोप्य रूपमा संस्थामा उजुरी गर्न सक्नेछ।</p>
+<p>उजुरी गरेको कारण उजुरीकर्तामाथि कुनै प्रतिशोध गर्न पाइने छैन।</p>
+</section>
+<section class="chapter" id="p5"><h2><span class="num">भाग–५</span>गुनासो सुनुवाइ तथा उजुरी व्यवस्थापन कार्यविधि</h2>
+<h3>१. उद्देश्य</h3>
+<p>यस कार्यविधिले संस्थासँग सम्बन्धित गुनासो, उजुरी, हिंसा, दुर्व्यवहार, भ्रष्टाचार, यौन उत्पीडन तथा अन्य नीति उल्लङ्घनलाई व्यवस्थित, गोप्य, निष्पक्ष र समयमै सम्बोधन गर्ने प्रक्रिया निर्धारण गर्दछ।</p>
+<h3>२. गुनासो गर्न सक्ने व्यक्ति</h3>
+<p>संस्थाका कर्मचारी, पदाधिकारी, लाभग्राही, सेवाग्राही, अभिभावक, साझेदार, स्वयंसेवक वा अन्य सरोकारवालाले उजुरी गर्न सक्नेछन्।</p>
+<h3>३. उजुरीका माध्यम</h3>
+<p>उजुरी निम्न माध्यमबाट गर्न सकिनेछ:</p>
+<ul class="bul">
+<li>लिखित निवेदन;</li>
+<li>मौखिक जानकारी;</li>
+<li>गुनासो पेटिका;</li>
+<li>फोन;</li>
+<li>इमेल;</li>
+<li>तोकिएको फोकल पर्सन;</li>
+<li>संस्थाले तोकेको अन्य सुरक्षित माध्यम।</li>
+</ul>
+<h3>४. उजुरी दर्ता</h3>
+<p>प्राप्त उजुरीलाई सम्भव भएसम्म निम्न विवरणसहित दर्ता गरिनेछ:</p>
+<ul class="bul">
+<li>उजुरी प्राप्त भएको मिति;</li>
+<li>उजुरीको प्रकृति;</li>
+<li>घटना भएको स्थान तथा समय;</li>
+<li>सम्बन्धित व्यक्तिको विवरण;</li>
+<li>उपलब्ध प्रमाण;</li>
+<li>तत्काल आवश्यक सुरक्षा वा सहयोग।</li>
+</ul>
+<h3>५. प्रारम्भिक मूल्याङ्कन</h3>
+<p>उजुरी प्राप्त भएपछि तोकिएको अधिकारीले:</p>
+<ol class="heads">
+<li>घटनाको प्रकृति पहिचान गर्ने;</li>
+<li>तत्काल जोखिमको मूल्याङ्कन गर्ने;</li>
+<li>पीडितको सुरक्षा आवश्यक भए व्यवस्था गर्ने;</li>
+<li>अनुसन्धान आवश्यक भए प्रक्रिया अघि बढाउने।</li>
+</ol>
+<h3>६. अनुसन्धान समिति</h3>
+<p>गम्भीर प्रकृतिको उजुरीमा संस्थाले आवश्यकताअनुसार निष्पक्ष अनुसन्धान समिति गठन गर्न सक्नेछ।</p>
+<p>समितिमा सम्बन्धित घटनामा प्रत्यक्ष स्वार्थ भएको व्यक्ति राखिने छैन।</p>
+<h3>७. अनुसन्धानका सिद्धान्त</h3>
+<p>अनुसन्धान गर्दा:</p>
+<ul class="bul">
+<li>निष्पक्षता;</li>
+<li>गोपनीयता;</li>
+<li>पीडितको सम्मान;</li>
+<li>आरोपित व्यक्तिको भनाइ राख्ने अधिकार;</li>
+<li>प्रमाणमा आधारित निर्णय;</li>
+<li>प्रतिशोधबाट सुरक्षा</li>
+</ul>
+<p>जस्ता सिद्धान्त पालना गरिनेछ।</p>
+<h3>८. निर्णय</h3>
+<p>अनुसन्धानबाट उल्लङ्घन पुष्टि भएमा संस्थाले उल्लङ्घनको प्रकृति र गम्भीरताअनुसार उपयुक्त अनुशासनात्मक कारबाही गर्नेछ।</p>
+<p>गम्भीर वा कानूनसँग सम्बन्धित घटना भएमा प्रचलित कानूनबमोजिम सम्बन्धित निकायमा जानकारी गराइनेछ।</p>
+<h3>९. गोपनीयता</h3>
+<p>उजुरीकर्ता, पीडित, आरोपित व्यक्ति तथा अनुसन्धानसँग सम्बन्धित संवेदनशील विवरण अनधिकृत व्यक्तिलाई सार्वजनिक गरिने छैन।</p>
+<h3>१०. झूटा उजुरी</h3>
+<p>जानाजानी कसैलाई हानि पुर्‍याउने उद्देश्यले झूटा उजुरी गर्नु अनुशासनात्मक विषय हुनेछ।</p>
+<p>तर उजुरी प्रमाणित नभएको मात्र कारणले उजुरीकर्तालाई झूटा उजुरी गरेको मानिने छैन।</p>
+<h3>११. अभिलेख व्यवस्थापन</h3>
+<p>संस्थाले उजुरी तथा अनुसन्धानसम्बन्धी अभिलेख सुरक्षित र गोप्य रूपमा राख्नेछ।</p>
+<p>अभिलेखमा अनधिकृत व्यक्तिको पहुँच रोक्न आवश्यक व्यवस्था गरिनेछ।</p>
+</section>
+<section class="chapter" id="p6"><h2><span class="num">भाग–६</span>कार्यान्वयन तथा जिम्मेवारी</h2>
+<h3>१. सञ्चालक समिति</h3>
+<p>सञ्चालक समितिको जिम्मेवारी:</p>
+<ul class="bul">
+<li>नीति स्वीकृत गर्ने;</li>
+<li>कार्यान्वयनको अनुगमन गर्ने;</li>
+<li>आवश्यक स्रोत उपलब्ध गराउने;</li>
+<li>गम्भीर उजुरीमा आवश्यक संस्थागत निर्णय गर्ने।</li>
+</ul>
+<h3>२. कार्यकारी नेतृत्व</h3>
+<p>कार्यकारी निर्देशक/कार्यकारी प्रमुखले:</p>
+<ul class="bul">
+<li>नीति कार्यान्वयन गर्ने;</li>
+<li>कर्मचारीलाई अभिमुखीकरण गर्ने;</li>
+<li>गुनासो प्रणाली प्रभावकारी बनाउने;</li>
+<li>जोखिमको अनुगमन गर्ने;</li>
+<li>आवश्यक सुधारात्मक कार्य गर्ने।</li>
+</ul>
+<h3>३. फोकल पर्सन</h3>
+<p>संस्थाले आवश्यकताअनुसार निम्नमध्ये फोकल पर्सन तोक्नेछ:</p>
+<ul class="bul">
+<li>बाल संरक्षण फोकल पर्सन;</li>
+<li>लैङ्गिक हिंसा तथा यौन उत्पीडन फोकल पर्सन;</li>
+<li>गुनासो तथा उजुरी फोकल पर्सन।</li>
+</ul>
+<p>एउटै व्यक्तिलाई जिम्मेवारी दिइएको अवस्थामा पनि हितको द्वन्द्व हुने घटना उसैले अनुसन्धान गर्न पाउने छैन।</p>
+</section>
+<section class="chapter" id="p7"><h2><span class="num">भाग–७</span>कर्मचारी तथा स्वयंसेवक आचारसंहिता</h2>
+<p>प्रत्येक कर्मचारी तथा स्वयंसेवकले:</p>
+<ol class="heads">
+<li>संस्थाको नीति तथा आचारसंहिता पालना गर्ने।</li>
+<li>सबै व्यक्तिलाई सम्मानपूर्वक व्यवहार गर्ने।</li>
+<li>भेदभाव नगर्ने।</li>
+<li>बालबालिका तथा जोखिममा रहेका व्यक्तिको सुरक्षा गर्ने।</li>
+<li>संस्थाको सम्पत्ति तथा स्रोतको संरक्षण गर्ने।</li>
+<li>भ्रष्टाचार वा अनियमितता देखेमा रिपोर्ट गर्ने।</li>
+<li>गोपनीय सूचना सुरक्षित राख्ने।</li>
+<li>उजुरीकर्तामाथि प्रतिशोध नगर्ने।</li>
+<li>पद तथा अधिकारको दुरुपयोग नगर्ने।</li>
+<li>व्यक्तिगत स्वार्थलाई संस्थाको हितभन्दा माथि नराख्ने।</li>
+</ol>
+</section>
+<section class="chapter" id="p8"><h2><span class="num">भाग–८</span>स्वीकृति तथा कार्यान्वयन</h2>
+<p>यो संस्थागत सुरक्षा तथा सुशासन नीति दस्तावेज पञ्चकोशी अपाङ्गता विकास मञ्चको सञ्चालक समितिबाट स्वीकृत भएको मितिदेखि लागू हुनेछ।</p>
+<p>संस्थाका सबै पदाधिकारी, कर्मचारी, स्वयंसेवक तथा सम्बन्धित सरोकारवालाले यस नीतिको पालना गर्नुपर्नेछ।</p>
+<p>स्वीकृत गर्ने निकाय: पञ्चकोशी अपाङ्गता विकास मञ्च, सञ्चालक समिति</p>
+<div class="fields">
+<div><span>अध्यक्ष:</span><i></i></div>
+<div><span>हस्ताक्षर:</span><i></i></div>
+<div><span>मिति:</span><i></i></div>
+<div><span>संस्थाको छाप:</span><i></i></div>
+</div>
+</section>
+<section class="annex" id="p9"><h2><span class="num">अनुसूची–१</span>गोपनीय उजुरी फाराम</h2>
+<div class="fields">
+<div><span>१. उजुरीकर्ताको नाम:</span><i></i></div>
+<div><span>२. सम्पर्क ठेगाना/फोन:</span><i></i></div>
+</div>
+<p>३. उजुरीको प्रकार:</p>
+<ul class="checks">
+<li>बाल संरक्षण</li>
+<li>लैङ्गिक हिंसा</li>
+<li>यौन उत्पीडन</li>
+<li>भ्रष्टाचार/आर्थिक अनियमितता</li>
+<li>भेदभाव</li>
+<li>हिंसा/दुर्व्यवहार</li>
+<li>अन्य</li>
+</ul>
+<div class="fields">
+<div><span>४. घटना भएको मिति:</span><i></i></div>
+<div><span>५. घटना भएको स्थान:</span><i></i></div>
+</div>
+<p>६. घटनाको विवरण:</p>
+<div class="lines" aria-hidden="true"><i></i><i></i><i></i></div>
+<p>७. सम्बन्धित व्यक्तिको विवरण:</p>
+<div class="lines" aria-hidden="true"><i></i><i></i></div>
+<p>८. उपलब्ध प्रमाण/साक्षी:</p>
+<div class="lines" aria-hidden="true"><i></i><i></i></div>
+<p>९. तत्काल सुरक्षा वा सहयोग आवश्यक छ?</p>
+<ul class="checks">
+<li>छ</li>
+<li>छैन</li>
+</ul>
+<div class="fields">
+<div class="wide"><span>१०. उजुरीकर्ताको हस्ताक्षर:</span><i></i></div>
+<div><span>मिति:</span><i></i></div>
+</div>
+</section>
+<section class="annex" id="p10"><h2><span class="num">अनुसूची–२</span>कर्मचारी/स्वयंसेवक प्रतिबद्धता पत्र</h2>
+<p>म ............................................................ ले पञ्चकोशी अपाङ्गता विकास मञ्चको संस्थागत सुरक्षा तथा सुशासन नीति, शून्य सहनशीलता नीति, बाल संरक्षण नीति, लैङ्गिक हिंसा तथा यौन उत्पीडनविरुद्धको नीति, भ्रष्टाचारविरुद्धको नीति तथा गुनासो सुनुवाइ कार्यविधि पढेको, बुझेको र पालना गर्ने प्रतिबद्धता व्यक्त गर्दछु।</p>
+<p>म कुनै पनि प्रकारको हिंसा, शोषण, दुर्व्यवहार, भेदभाव, यौन उत्पीडन, बाल दुर्व्यवहार, भ्रष्टाचार तथा पदको दुरुपयोग नगर्ने र त्यस्तो घटना थाहा पाएमा संस्थाको निर्धारित प्रक्रियामार्फत जानकारी गराउनेछु।</p>
+<div class="fields">
+<div><span>नाम:</span><i></i></div>
+<div><span>पद:</span><i></i></div>
+<div><span>हस्ताक्षर:</span><i></i></div>
+<div><span>मिति:</span><i></i></div>
+</div>
+</section>
+<section class="annex" id="p11"><h2><span class="num">अनुसूची–३</span>सम्पर्क तथा उजुरी संयन्त्र</h2>
+<div class="fields">
+<div class="wide"><span>गुनासो/उजुरी फोकल पर्सन:</span><i></i></div>
+<div><span>सम्पर्क नम्बर:</span><i></i></div>
+<div><span>इमेल:</span><i></i></div>
+<div class="wide"><span>बाल संरक्षण फोकल पर्सन:</span><i></i></div>
+<div><span>सम्पर्क नम्बर:</span><i></i></div>
+<div class="wide"><span>लैङ्गिक हिंसा तथा यौन उत्पीडन फोकल पर्सन:</span><i></i></div>
+<div><span>सम्पर्क नम्बर:</span><i></i></div>
+<div class="wide"><span>गुनासो पेटिका राखिएको स्थान:</span><i></i></div>
+</div>
+<p>आपत्कालीन अवस्थामा: प्रचलित कानूनबमोजिम सम्बन्धित सरकारी/सुरक्षा निकायसँग आवश्यक समन्वय गरिनेछ।</p>
+</section>
+    <div class="back">
+      <a href="../index.html#policies">&larr; सबै नीतिहरूमा फर्कनुहोस्</a>
+      <a class="to-top" href="#policy">माथि जानुहोस् &uarr;</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
